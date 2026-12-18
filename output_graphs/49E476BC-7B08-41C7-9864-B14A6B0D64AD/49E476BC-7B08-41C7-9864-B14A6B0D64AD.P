@@ -1,0 +1,19 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(internet).
+attackGoal(execCode(other, root)).
+
+/* [블록 2 대체] 사회공학(피싱)/권한 오남용(Misuse) 실행 경로 */
+hasAccount(victim_user, other, user).
+inCompetent(victim_user).
+vulExists(other, 'VCDB-SOC-PHISHING', email_client).
+vulProperty('VCDB-SOC-PHISHING', remoteExploit, privEscalation).
+networkServiceInfo(other, email_client, anyProtocol, anyPort, user).
+hacl(internet, other, anyProtocol, anyPort).
+
+/* [블록 3] 내부 권한 상승 및 악성코드 실행 (RULE 1 연계) */
+vulExists(other, 'VCDB-MAL-RANSOMWARE', local_system).
+vulProperty('VCDB-MAL-RANSOMWARE', localExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(other, user, write, 'stored_data').
+canAccessFile(other, root, read, 'stored_data').

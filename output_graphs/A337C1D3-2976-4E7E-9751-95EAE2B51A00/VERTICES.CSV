@@ -1,0 +1,16 @@
+1,"accessFile(code_repository,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(code_repository,user,read,stored_data)","LEAF",1
+4,"execCode(code_repository,user)","OR",0
+5,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+6,"canAccessHost(code_repository)","OR",0
+7,"RULE 8 (Access a host through executing code on the machine)","AND",0
+8,"hasAccount(victim_user,code_repository,user)","LEAF",1
+9,"principalCompromised(victim_user)","OR",0
+10,"RULE 12 (password sniffing)","AND",0
+11,"RULE 2 (remote exploit of a server program)","AND",0
+12,"netAccess(code_repository,anyProtocol,anyPort)","OR",0
+13,"RULE 7 (direct on-host access)","AND",0
+14,"attackerLocated(code_repository)","LEAF",1
+15,"networkServiceInfo(code_repository,local_service,anyProtocol,anyPort,user)","LEAF",1
+16,"vulExists(code_repository,'VCDB-MISUSE-ABUSE',local_service,remoteExploit,privEscalation)","LEAF",1

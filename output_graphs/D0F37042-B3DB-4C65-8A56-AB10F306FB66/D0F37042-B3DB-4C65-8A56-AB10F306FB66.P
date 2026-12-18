@@ -1,0 +1,17 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(internet).
+attackGoal(execCode(web_app, root)).
+
+/* [블록 2] 네트워크 접근 및 원격/내부 침투 (RULE 6/7 -> RULE 2 연계) */
+hacl(internet, web_app, anyProtocol, anyPort).
+networkServiceInfo(web_app, web_application, anyProtocol, anyPort, user).
+vulExists(web_app, 'VCDB-IN-INFILTRATE', web_application).
+vulProperty('VCDB-IN-INFILTRATE', remoteExploit, privEscalation).
+
+/* [블록 3] 내부 권한 상승 및 악성코드 실행 (RULE 1 연계) */
+vulExists(web_app, 'VCDB-MAL-CAPTURE_STORED_DATA', local_system).
+vulProperty('VCDB-MAL-CAPTURE_STORED_DATA', localExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(web_app, user, write, 'stored_data').
+canAccessFile(web_app, root, read, 'stored_data').

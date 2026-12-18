@@ -1,0 +1,16 @@
+1,"execCode(code_repository,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(code_repository,'VCDB-MAL-BACKDOOR_OR_C2',local_system,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(code_repository,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(code_repository,anyProtocol,anyPort)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,code_repository,anyProtocol,anyPort)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(code_repository,unknown_svc,anyProtocol,anyPort,user)","LEAF",1
+12,"vulExists(code_repository,'VCDB-HACK-EXPLOIT_VULN',unknown_svc,remoteExploit,privEscalation)","LEAF",1
+13,"RULE 4 (Trojan horse installation)","AND",0
+14,"accessFile(code_repository,write,stored_data)","OR",0
+15,"RULE 10 (execCode implies file access)","AND",0
+16,"canAccessFile(code_repository,user,write,stored_data)","LEAF",1

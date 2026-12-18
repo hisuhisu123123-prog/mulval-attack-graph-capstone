@@ -1,0 +1,11 @@
+1,"accessFile(web_app,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(web_app,user,read,stored_data)","LEAF",1
+4,"execCode(web_app,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(web_app,anyProtocol,anyPort)","OR",0
+7,"RULE 6 (direct network access)","AND",0
+8,"hacl(internet,web_app,anyProtocol,anyPort)","LEAF",1
+9,"attackerLocated(internet)","LEAF",1
+10,"networkServiceInfo(web_app,web_application,anyProtocol,anyPort,user)","LEAF",1
+11,"vulExists(web_app,'VCDB-HACK-PATH_TRAVERSAL',web_application,remoteExploit,privEscalation)","LEAF",1

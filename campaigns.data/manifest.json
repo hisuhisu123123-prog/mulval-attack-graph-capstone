@@ -1,0 +1,682 @@
+[
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--0257b35b-93ef-4a70-80dd-ad5258e6045b",
+    "external_id": "C0022",
+    "name": "Operation Dream Job",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 59,
+    "file": "enterprise/C0022_Operation_Dream_Job.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--0c259854-4044-4f6c-ac49-118d484b3e3b",
+    "external_id": "C0035",
+    "name": "KV Botnet Activity",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 21,
+    "file": "enterprise/C0035_KV_Botnet_Activity.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--1169ff24-b35f-4d8d-8cf3-643a2834227f",
+    "external_id": "C0041",
+    "name": "FrostyGoop Incident",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 5,
+    "file": "enterprise/C0041_FrostyGoop_Incident.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--1a0576df-df21-4775-843e-844d8a58a94b",
+    "external_id": "C0058",
+    "name": "SharePoint ToolShell Exploitation",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 39,
+    "file": "enterprise/C0058_SharePoint_ToolShell_Exploitation.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--26d9ebae-de59-427f-ae9a-349456bae4b1",
+    "external_id": "C0001",
+    "name": "Frankenstein",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 28,
+    "file": "enterprise/C0001_Frankenstein.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--276671b5-5425-48db-ad65-c8c2564a969b",
+    "external_id": "C0047",
+    "name": "RedDelta Modified PlugX Infection Chain Operations",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 25,
+    "file": "enterprise/C0047_RedDelta_Modified_PlugX_Infection_Chain_Operations.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--35879bf3-0a21-4cc1-9e42-6de917a22501",
+    "external_id": "C0056",
+    "name": "RedPenguin",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 29,
+    "file": "enterprise/C0056_RedPenguin.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--37764c78-2a99-46d1-a7ea-6454b9bf93a0",
+    "external_id": "C0013",
+    "name": "Operation Sharpshooter",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 14,
+    "file": "enterprise/C0013_Operation_Sharpshooter.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4553292d-12c6-4a93-934d-12160370d4e0",
+    "external_id": "C0006",
+    "name": "Operation Honeybee",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 33,
+    "file": "enterprise/C0006_Operation_Honeybee.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--455b011a-2510-49ab-a96f-2f84d6a80189",
+    "external_id": "C0048",
+    "name": "Operation MidnightEclipse",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 18,
+    "file": "enterprise/C0048_Operation_MidnightEclipse.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--45a98f02-852f-49b2-94c0-c63207bebbbf",
+    "external_id": "C0030",
+    "name": "Triton Safety Instrumented System Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 12,
+    "file": "enterprise/C0030_Triton_Safety_Instrumented_System_Attack.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4603cf2f-06d0-4970-9c5d-5071b08c817f",
+    "external_id": "C0016",
+    "name": "Operation Dust Storm",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 23,
+    "file": "enterprise/C0016_Operation_Dust_Storm.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--46421788-b6e1-4256-b351-f8beffd1afba",
+    "external_id": "C0028",
+    "name": "2015 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 20,
+    "file": "enterprise/C0028_2015_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4b7f9839-4822-4c19-8a1f-70bb61ba97e1",
+    "external_id": "C0043",
+    "name": "Indian Critical Infrastructure Intrusions",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 10,
+    "file": "enterprise/C0043_Indian_Critical_Infrastructure_Intrusions.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4c840263-bbda-440d-a22b-674679ddebf1",
+    "external_id": "C0005",
+    "name": "Operation Spalax",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 19,
+    "file": "enterprise/C0005_Operation_Spalax.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4fd53ccc-c6b1-4e3c-abe8-a456d46d789e",
+    "external_id": "C0057",
+    "name": "3CX Supply Chain Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 24,
+    "file": "enterprise/C0057_3CX_Supply_Chain_Attack.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--4fdd2487-26c1-494e-8702-ec5abe9aa1d9",
+    "external_id": "C0029",
+    "name": "Cutting Edge",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 42,
+    "file": "enterprise/C0029_Cutting_Edge.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--519ee082-8ab6-439b-988f-a8a3f02c8d30",
+    "external_id": "C0018",
+    "name": "C0018",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 25,
+    "file": "enterprise/C0018_C0018.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--57541e3b-657e-463a-a4ab-ca08d7ea9965",
+    "external_id": "C0037",
+    "name": "Water Curupira Pikabot Distribution",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 13,
+    "file": "enterprise/C0037_Water_Curupira_Pikabot_Distribution.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--57899965-b171-48ed-bbb4-8faffa3d836a",
+    "external_id": "C0045",
+    "name": "ShadowRay",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 10,
+    "file": "enterprise/C0045_ShadowRay.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--58c4fd17-88f5-433a-8242-e9cac31f3c45",
+    "external_id": "C0050",
+    "name": "J-magic Campaign",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 5,
+    "file": "enterprise/C0050_J-magic_Campaign.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--590cd5b0-2421-4158-84a2-db13b5db02a3",
+    "external_id": "C0062",
+    "name": "Anthropic AI-orchestrated Campaign",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 27,
+    "file": "enterprise/C0062_Anthropic_AI-orchestrated_Campaign.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--712e38c3-a656-426a-9b3b-a6bfb63294c6",
+    "external_id": "C0021",
+    "name": "C0021",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 16,
+    "file": "enterprise/C0021_C0021.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--75ea699b-bff5-4541-b9b7-df4996c9db3c",
+    "external_id": "C0061",
+    "name": "Operation Digital Eye",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 26,
+    "file": "enterprise/C0061_Operation_Digital_Eye.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--78068e68-4124-4243-b6f4-76e4e5be8a06",
+    "external_id": "C0015",
+    "name": "C0015",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 39,
+    "file": "enterprise/C0015_C0015.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--7854c1a0-f06c-4876-98a4-4bbd34751b05",
+    "external_id": "C0023",
+    "name": "Operation Ghost",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 14,
+    "file": "enterprise/C0023_Operation_Ghost.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--7ab2f1a1-26af-4204-ad84-d640fde391da",
+    "external_id": "C0044",
+    "name": "Juicy Mix",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 16,
+    "file": "enterprise/C0044_Juicy_Mix.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--7e21077d-2589-43a7-a5f9-490061289526",
+    "external_id": "C0038",
+    "name": "HomeLand Justice",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 33,
+    "file": "enterprise/C0038_HomeLand_Justice.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--7ec2826c-0bf0-4b47-acae-fd683431a4ca",
+    "external_id": "C0032",
+    "name": "C0032",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 19,
+    "file": "enterprise/C0032_C0032.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--808d6b30-df4e-4341-8248-724da4bac650",
+    "external_id": "C0024",
+    "name": "SolarWinds Compromise",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 83,
+    "file": "enterprise/C0024_SolarWinds_Compromise.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--81e89fb4-8d07-4d8a-82f4-bf084f9d5d53",
+    "external_id": "C0036",
+    "name": "Pikabot Distribution February 2024",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 5,
+    "file": "enterprise/C0036_Pikabot_Distribution_February_2024.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--83e1f587-34da-44cc-b65b-a72479cb1616",
+    "external_id": "C0052",
+    "name": "SPACEHOP Activity",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 6,
+    "file": "enterprise/C0052_SPACEHOP_Activity.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--8a7c55ea-f363-4a03-b4c5-fa3fdb132d8f",
+    "external_id": "C0060",
+    "name": "Operation AkaiRyū",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 35,
+    "file": "enterprise/C0060_Operation_AkaiRyū.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--8d2bc130-89fe-466e-a4f9-6bce6129c2b8",
+    "external_id": "C0007",
+    "name": "FunnyDream",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 22,
+    "file": "enterprise/C0007_FunnyDream.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--93c23946-49af-41f4-ac03-40f9ffc7419b",
+    "external_id": "C0012",
+    "name": "Operation CuckooBees",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 35,
+    "file": "enterprise/C0012_Operation_CuckooBees.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--9cea8bec-07c5-422b-84b8-99d3128ce570",
+    "external_id": "C0059",
+    "name": "Salesforce Data Exfiltration",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 19,
+    "file": "enterprise/C0059_Salesforce_Data_Exfiltration.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--a010610e-22cb-437e-bfde-b78861bdca7a",
+    "external_id": "C0051",
+    "name": "APT28 Nearest Neighbor Campaign",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 21,
+    "file": "enterprise/C0051_APT28_Nearest_Neighbor_Campaign.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--a1f5df89-ec82-45ef-b229-4ca6a407dc4f",
+    "external_id": "C0042",
+    "name": "Outer Space",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 11,
+    "file": "enterprise/C0042_Outer_Space.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--a543ef15-91ea-4aa9-9c10-267d56e1ee82",
+    "external_id": "C0046",
+    "name": "ArcaneDoor",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 27,
+    "file": "enterprise/C0046_ArcaneDoor.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--a6aba167-5ada-4812-9da1-912c0e73335d",
+    "external_id": "C0063",
+    "name": "2025 Poland Wiper Attacks",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 64,
+    "file": "enterprise/C0063_2025_Poland_Wiper_Attacks.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--a82bc5ad-5f95-4c6a-9f25-aaf6f476a3c4",
+    "external_id": "C0033",
+    "name": "C0033",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 2,
+    "file": "enterprise/C0033_C0033.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--aa73efef-1418-4dbe-b43c-87a498e97234",
+    "external_id": "C0025",
+    "name": "2016 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 23,
+    "file": "enterprise/C0025_2016_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--ab747e62-1bcb-479f-a26b-1cd39d413d81",
+    "external_id": "C0010",
+    "name": "C0010",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 11,
+    "file": "enterprise/C0010_C0010.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--add4d9de-1256-4166-83b8-57087288dced",
+    "external_id": "C0040",
+    "name": "APT41 DUST",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 28,
+    "file": "enterprise/C0040_APT41_DUST.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--ae407e32-87e0-4d92-8705-3ae25d504d8a",
+    "external_id": "C0002",
+    "name": "Night Dragon",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 34,
+    "file": "enterprise/C0002_Night_Dragon.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--af0ec65a-caa9-40ef-b1c7-21b71fbf3a10",
+    "external_id": "C0039",
+    "name": "Versa Director Zero Day Exploitation",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 10,
+    "file": "enterprise/C0039_Versa_Director_Zero_Day_Exploitation.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--b03d5112-e23a-4ac8-add0-be7502d24eff",
+    "external_id": "C0014",
+    "name": "Operation Wocao",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 79,
+    "file": "enterprise/C0014_Operation_Wocao.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--b4e5a4a9-f3be-4631-ba8f-da6ebb067fac",
+    "external_id": "C0011",
+    "name": "C0011",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 10,
+    "file": "enterprise/C0011_C0011.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--b66bc597-399c-4e4d-828a-1ed4a7f1fb15",
+    "external_id": "C0049",
+    "name": "Leviathan Australian Intrusions",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 27,
+    "file": "enterprise/C0049_Leviathan_Australian_Intrusions.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--ba6dfa37-f401-4140-88b0-8938f2895e61",
+    "external_id": "C0017",
+    "name": "C0017",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 36,
+    "file": "enterprise/C0017_C0017.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--c89fa3ff-4773-4daf-8aec-d8f43f10116e",
+    "external_id": "C0026",
+    "name": "C0026",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 12,
+    "file": "enterprise/C0026_C0026.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--df74f7ad-b10d-431c-9f1d-a2bc18dadefa",
+    "external_id": "C0027",
+    "name": "C0027",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 30,
+    "file": "enterprise/C0027_C0027.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--df8eb785-70f8-4300-b444-277ba849083d",
+    "external_id": "C0034",
+    "name": "2022 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 12,
+    "file": "enterprise/C0034_2022_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--e7511089-1076-4a3b-984d-1a0a8afe31e9",
+    "external_id": "C0055",
+    "name": "Quad7 Activity",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 16,
+    "file": "enterprise/C0055_Quad7_Activity.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--f494272a-c110-4574-be90-42c4957f7ae7",
+    "external_id": "C0053",
+    "name": "FLORAHOX Activity",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 7,
+    "file": "enterprise/C0053_FLORAHOX_Activity.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--f9cc545e-b0ef-4b92-8884-a3a4427609f6",
+    "external_id": "C0004",
+    "name": "CostaRicto",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 16,
+    "file": "enterprise/C0004_CostaRicto.json"
+  },
+  {
+    "domain": "enterprise",
+    "stix_id": "campaign--199f5568-ca25-4892-b7a5-870503e4d0f4",
+    "external_id": "C0064",
+    "name": "AI-Assisted Breach of Mexico's Government Infrastructure",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 67,
+    "file": "enterprise/C0064_AI-Assisted_Breach_of_Mexico's_Government_Infrastructure.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--1169ff24-b35f-4d8d-8cf3-643a2834227f",
+    "external_id": "C0041",
+    "name": "FrostyGoop Incident",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 5,
+    "file": "ics/C0041_FrostyGoop_Incident.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--45a98f02-852f-49b2-94c0-c63207bebbbf",
+    "external_id": "C0030",
+    "name": "Triton Safety Instrumented System Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 12,
+    "file": "ics/C0030_Triton_Safety_Instrumented_System_Attack.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--46421788-b6e1-4256-b351-f8beffd1afba",
+    "external_id": "C0028",
+    "name": "2015 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 23,
+    "file": "ics/C0028_2015_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--65281d3e-b03c-46b8-8cd8-716363ac3cb2",
+    "external_id": "C0009",
+    "name": "Oldsmar Treatment Plant Intrusion",
+    "revoked": false,
+    "deprecated": true,
+    "related_relationships": 0,
+    "file": "ics/C0009_Oldsmar_Treatment_Plant_Intrusion.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--70cab19e-1745-425e-b3db-c02cd5ff157a",
+    "external_id": "C0020",
+    "name": "Maroochy Water Breach",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 12,
+    "file": "ics/C0020_Maroochy_Water_Breach.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--8fda050f-470d-4401-994e-35c1a6c301de",
+    "external_id": "C0031",
+    "name": "Unitronics Defacement Campaign",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 7,
+    "file": "ics/C0031_Unitronics_Defacement_Campaign.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--a6aba167-5ada-4812-9da1-912c0e73335d",
+    "external_id": "C0063",
+    "name": "2025 Poland Wiper Attacks",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 21,
+    "file": "ics/C0063_2025_Poland_Wiper_Attacks.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--aa73efef-1418-4dbe-b43c-87a498e97234",
+    "external_id": "C0025",
+    "name": "2016 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 9,
+    "file": "ics/C0025_2016_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--df8eb785-70f8-4300-b444-277ba849083d",
+    "external_id": "C0034",
+    "name": "2022 Ukraine Electric Power Attack",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 6,
+    "file": "ics/C0034_2022_Ukraine_Electric_Power_Attack.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--199f5568-ca25-4892-b7a5-870503e4d0f4",
+    "external_id": "C0064",
+    "name": "AI-Assisted Breach of Mexico's Government Infrastructure",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 1,
+    "file": "ics/C0064_AI-Assisted_Breach_of_Mexico's_Government_Infrastructure.json"
+  },
+  {
+    "domain": "ics",
+    "stix_id": "campaign--5cae2d7e-ce03-4a20-b7a7-32e846d26121",
+    "external_id": "C0066",
+    "name": "2026 U.S. Water Utilities Attacks",
+    "revoked": false,
+    "deprecated": false,
+    "related_relationships": 9,
+    "file": "ics/C0066_2026_U.S._Water_Utilities_Attacks.json"
+  }
+]

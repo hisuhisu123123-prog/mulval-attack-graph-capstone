@@ -1,0 +1,50 @@
+:-(mvTrc(execCode(_h7799,_h7800,0)),','(mvTrc(principalCompromised(_h7805,_h7848)),','(hasAccount(_h7805,_h7799,_h7800),','(mvTrc(canAccessHost(_h7799,_h7886)),assert_trace(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(_h7799,_h7800),[canAccessHost(_h7799),hasAccount(_h7805,_h7799,_h7800),principalCompromised(_h7805)])))))).
+
+:-(mvTrc(execCode(_h7799,root,1)),','(mvTrc(execCode(_h7799,_h7806,_h7846)),','(vulExists(_h7799,_h7809,_h7810,localExploit,privEscalation),assert_trace(because(1,rule_desc('local exploit',1.0),execCode(_h7799,root),[vulExists(_h7799,_h7809,_h7810,localExploit,privEscalation),execCode(_h7799,_h7806)]))))).
+
+:-(mvTrc(execCode(_h7799,_h7800,2)),','(vulExists(_h7799,_h7806,_h7807,remoteExploit,privEscalation),','(networkServiceInfo(_h7799,_h7807,_h7816,_h7817,_h7800),','(mvTrc(netAccess(_h7799,_h7816,_h7817,_h7875)),assert_trace(because(2,rule_desc('remote exploit of a server program',1.0),execCode(_h7799,_h7800),[netAccess(_h7799,_h7816,_h7817),networkServiceInfo(_h7799,_h7807,_h7816,_h7817,_h7800),vulExists(_h7799,_h7806,_h7807,remoteExploit,privEscalation)])))))).
+
+:-(mvTrc(execCode(_h7799,_h7800,3)),','(vulExists(_h7799,_h7806,_h7807,remoteClient,privEscalation),','(hasAccount(_h7814,_h7799,_h7800),','(mvTrc(accessMaliciousInput(_h7799,_h7814,_h7807,_h7873)),assert_trace(because(3,rule_desc('remote exploit for a client program',0.5),execCode(_h7799,_h7800),[accessMaliciousInput(_h7799,_h7814,_h7807),hasAccount(_h7814,_h7799,_h7800),vulExists(_h7799,_h7806,_h7807,remoteClient,privEscalation)])))))).
+
+:-(mvTrc(execCode(_h7799,root,4)),','(mvTrc(accessFile(_h7799,write,_h7804,_h7847)),assert_trace(because(4,rule_desc('Trojan horse installation',0.80000000000000004),execCode(_h7799,root),[accessFile(_h7799,write,_h7804)])))).
+
+:-(mvTrc(netAccess(_h7799,_h7800,_h7801,5)),','(mvTrc(execCode(_h7806,_h7807,_h7852)),','(advances(_h7806,_h7799),','(hacl(_h7806,_h7799,_h7800,_h7801),assert_trace(because(5,rule_desc('multi-hop access',0.5),netAccess(_h7799,_h7800,_h7801),[hacl(_h7806,_h7799,_h7800,_h7801),advances(_h7806,_h7799),execCode(_h7806,_h7807)])))))).
+
+:-(mvTrc(netAccess(_h7799,_h7800,_h7801,6)),','(attackerLocated(_h7806),','(hacl(_h7806,_h7799,_h7800,_h7801),assert_trace(because(6,rule_desc('direct network access',1.0),netAccess(_h7799,_h7800,_h7801),[hacl(_h7806,_h7799,_h7800,_h7801),attackerLocated(_h7806)]))))).
+
+:-(mvTrc(netAccess(_h7799,_h7800,_h7801,7)),','(attackerLocated(_h7799),assert_trace(because(7,rule_desc('direct on-host access',1.0),netAccess(_h7799,_h7800,_h7801),[attackerLocated(_h7799)])))).
+
+:-(mvTrc(canAccessHost(_h7799,8)),','(mvTrc(execCode(_h7799,_h7802,_h7845)),assert_trace(because(8,rule_desc('Access a host through executing code on the machine',1.0),canAccessHost(_h7799),[execCode(_h7799,_h7802)])))).
+
+:-(mvTrc(canAccessHost(_h7799,9)),','(mvTrc(logInService(_h7799,_h7805,_h7806,_h7844)),','(mvTrc(netAccess(_h7799,_h7805,_h7806,_h7887)),assert_trace(because(9,rule_desc('Access a host through a log-in service',1.0),canAccessHost(_h7799),[netAccess(_h7799,_h7805,_h7806),logInService(_h7799,_h7805,_h7806)]))))).
+
+:-(mvTrc(accessFile(_h7799,_h7800,_h7801,10)),','(mvTrc(execCode(_h7799,_h7807,_h7846)),','(canAccessFile(_h7799,_h7807,_h7800,_h7801),assert_trace(because(10,rule_desc('execCode implies file access',1.0),accessFile(_h7799,_h7800,_h7801),[canAccessFile(_h7799,_h7807,_h7800,_h7801),execCode(_h7799,_h7807)]))))).
+
+:-(mvTrc(principalCompromised(_h7799,11)),','(hasAccount(_h7799,_h7805,_h7806),','(mvTrc(execCode(_h7805,root,_h7857)),assert_trace(because(11,rule_desc('password sniffing',0.80000000000000004),principalCompromised(_h7799),[execCode(_h7805,root),hasAccount(_h7799,_h7805,_h7806)]))))).
+
+:-(mvTrc(principalCompromised(_h7799,12)),','(hasAccount(_h7799,_h7805,_h7806),','(mvTrc(execCode(_h7805,_h7806,_h7857)),assert_trace(because(12,rule_desc('password sniffing',0.80000000000000004),principalCompromised(_h7799),[execCode(_h7805,_h7806),hasAccount(_h7799,_h7805,_h7806)]))))).
+
+:-(mvTrc(logInService(_h7799,_h7800,_h7801,13)),','(networkServiceInfo(_h7799,sshd,_h7800,_h7801,_h7807),assert_trace(because(13,rule_desc('',1),logInService(_h7799,_h7800,_h7801),[networkServiceInfo(_h7799,sshd,_h7800,_h7801,_h7807)])))).
+
+:-(mvTrc(logInService(_h7799,_h7800,_h7801,14)),','(networkServiceInfo(_h7799,vpnService,_h7800,_h7801,_h7807),assert_trace(because(14,rule_desc('',1),logInService(_h7799,_h7800,_h7801),[networkServiceInfo(_h7799,vpnService,_h7800,_h7801,_h7807)])))).
+
+:-(mvTrc(accessFile(_h7799,_h7800,_h7801,15)),','(nfsMounted(_h7806,_h7807,_h7799,_h7801,_h7800),','(mvTrc(accessFile(_h7806,_h7800,_h7807,_h7858)),assert_trace(because(15,rule_desc('NFS semantics',1),accessFile(_h7799,_h7800,_h7801),[accessFile(_h7806,_h7800,_h7807),nfsMounted(_h7806,_h7807,_h7799,_h7801,_h7800)]))))).
+
+:-(mvTrc(accessFile(_h7799,_h7800,_h7801,16)),','(nfsMounted(_h7799,_h7801,_h7808,_h7809,read),','(mvTrc(accessFile(_h7808,_h7800,_h7809,_h7858)),assert_trace(because(16,rule_desc('NFS semantics',1),accessFile(_h7799,_h7800,_h7801),[accessFile(_h7808,_h7800,_h7809),nfsMounted(_h7799,_h7801,_h7808,_h7809,read)]))))).
+
+:-(mvTrc(accessFile(_h7799,_h7800,_h7801,17)),','(mvTrc(execCode(_h7806,_h7807,_h7854)),','(nfsExportInfo(_h7799,_h7801,_h7800,_h7806),','(hacl(_h7806,_h7799,nfsProtocol,nfsPort),assert_trace(because(17,rule_desc('NFS shell',0.80000000000000004),accessFile(_h7799,_h7800,_h7801),[hacl(_h7806,_h7799,nfsProtocol,nfsPort),nfsExportInfo(_h7799,_h7801,_h7800,_h7806),execCode(_h7806,_h7807)])))))).
+
+:-(mvTrc(canAccessFile(_h7799,_h7800,_h7801,_h7802,18)),','(localFileProtection(_h7799,_h7800,_h7801,_h7802),assert_trace(because(18,rule_desc('',1),canAccessFile(_h7799,_h7800,_h7801,_h7802),[localFileProtection(_h7799,_h7800,_h7801,_h7802)])))).
+
+:-(mvTrc(vulExists(_h7799,_h7800,_h7801,_h7802,_h7803,19)),','(vulExists(_h7799,_h7800,_h7801),','(vulProperty(_h7800,_h7802,_h7803),assert_trace(because(19,rule_desc('',1),vulExists(_h7799,_h7800,_h7801,_h7802,_h7803),[vulProperty(_h7800,_h7802,_h7803),vulExists(_h7799,_h7800,_h7801)]))))).
+
+:-(mvTrc(vulExists(_h7799,_h7800,_h7801,_h7802,_h7803,20)),','(bugHyp(_h7799,_h7801,_h7802,_h7803),assert_trace(because(20,rule_desc('Introducing hypothetical bug',1),vulExists(_h7799,_h7800,_h7801,_h7802,_h7803),[bugHyp(_h7799,_h7801,_h7802,_h7803)])))).
+
+:-(mvTrc(vulExists(_h7799,_h7800,_h7801,_h7802,_h7803,21)),','(vulExists(_h7799,_h7800,_h7810,_h7802,_h7803),','(dependsOn(_h7799,_h7801,_h7810),assert_trace(because(21,rule_desc('Library bug',1),vulExists(_h7799,_h7800,_h7801,_h7802,_h7803),[dependsOn(_h7799,_h7801,_h7810),vulExists(_h7799,_h7800,_h7810,_h7802,_h7803)]))))).
+
+:-(mvTrc(accessMaliciousInput(_h7799,_h7800,_h7801,22)),','(inCompetent(_h7800),','(hacl(_h7799,_h7812,httpProtocol,httpPort),','(attackerLocated(_h7812),assert_trace(because(22,rule_desc('Browsing a malicious website',0.80000000000000004),accessMaliciousInput(_h7799,_h7800,_h7801),[attackerLocated(_h7812),hacl(_h7799,_h7812,httpProtocol,httpPort),inCompetent(_h7800)])))))).
+
+:-(mvTrc(accessMaliciousInput(_h7799,_h7800,_h7801,23)),','(competent(_h7800),','(hacl(_h7799,_h7812,httpProtocol,httpPort),','(attackerLocated(_h7812),assert_trace(because(23,rule_desc('Browsing a malicious website',0.10000000000000001),accessMaliciousInput(_h7799,_h7800,_h7801),[attackerLocated(_h7812),hacl(_h7799,_h7812,httpProtocol,httpPort),competent(_h7800)])))))).
+
+:-(mvTrc(accessMaliciousInput(_h7799,_h7800,_h7801,24)),','(inCompetent(_h7800),','(isWebServer(_h7811),','(hacl(_h7799,_h7811,httpProtocol,httpPort),','(mvTrc(execCode(_h7811,_h7822,_h7880)),assert_trace(because(24,rule_desc('Browsing a compromised website',0.40000000000000002),accessMaliciousInput(_h7799,_h7800,_h7801),[execCode(_h7811,_h7822),hacl(_h7799,_h7811,httpProtocol,httpPort),isWebServer(_h7811),inCompetent(_h7800)]))))))).
+

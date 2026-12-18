@@ -1,0 +1,17 @@
+:-['/home/hisu/다운로드/mulval/lib/libmulval'].
+:-['/home/hisu/다운로드/mulval/src/analyzer/translate'].
+:-['/home/hisu/다운로드/mulval/src/analyzer/attack_trace'].
+:-['/home/hisu/다운로드/mulval/src/analyzer/auxiliary'].
+
+:-dynamic meta/1.
+
+:-load_dyn('running_rules.P').
+
+:-load_dyn('D78C8E3E-4463-45E4-A221-A83E2C9F064C.P').
+
+:-assert(traceMode(completeTrace2)).
+
+:-load_dyn('/home/hisu/다운로드/mulval/src/analyzer/advances_notrim.P').
+
+:-assert(cvss(_, none)).
+

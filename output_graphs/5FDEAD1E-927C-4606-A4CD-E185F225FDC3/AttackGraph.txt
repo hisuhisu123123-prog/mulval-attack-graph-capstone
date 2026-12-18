@@ -1,0 +1,36 @@
+1,"accessFile(former_employee,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(former_employee,user,read,stored_data)","LEAF",1
+2,3,-1
+4,"execCode(former_employee,user)","OR",0
+5,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+6,"canAccessHost(former_employee)","OR",0
+7,"RULE 8 (Access a host through executing code on the machine)","AND",0
+7,4,-1
+6,7,-1
+5,6,-1
+8,"hasAccount(victim_user,former_employee,user)","LEAF",1
+5,8,-1
+9,"principalCompromised(victim_user)","OR",0
+10,"RULE 12 (password sniffing)","AND",0
+10,4,-1
+10,8,-1
+9,10,-1
+5,9,-1
+4,5,-1
+11,"RULE 2 (remote exploit of a server program)","AND",0
+12,"netAccess(former_employee,anyProtocol,anyPort)","OR",0
+13,"RULE 6 (direct network access)","AND",0
+14,"hacl(internet,former_employee,anyProtocol,anyPort)","LEAF",1
+13,14,-1
+15,"attackerLocated(internet)","LEAF",1
+13,15,-1
+12,13,-1
+11,12,-1
+16,"networkServiceInfo(former_employee,local_service,anyProtocol,anyPort,user)","LEAF",1
+11,16,-1
+17,"vulExists(former_employee,'VCDB-MISUSE-ABUSE',local_service,remoteExploit,privEscalation)","LEAF",1
+11,17,-1
+4,11,-1
+2,4,-1
+1,2,-1

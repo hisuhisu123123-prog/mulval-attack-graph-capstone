@@ -1,0 +1,8 @@
+﻿field,label,records_with_any_value,total_records,coverage_percent,interpretation
+attack_start,공격 시작점,4324,10391,41.61,vector 등 대리표현; 최초 접근점 확증 아님
+target_host,대상 호스트,10391,10391,100.0,자산 유형/코드일 수 있어 실제 호스트와 구별
+accessible_service,접근 가능한 서비스,2165,10391,20.84,서비스 언급은 접근 가능성의 증거가 아님
+vulnerability_condition,취약점 또는 공격 조건,6180,10391,59.47,CVE/분류/메모 후보를 포함
+attack_stages,공격 단계와 단계 간 연결,2627,10391,25.28,event_chain이 있으면 배열 순서 보존
+privilege_gained,획득한 권한,189,10391,1.82,권한 단서 후보; 낮은 커버리지 예상
+final_goal,최종 목표,1701,10391,16.37,관찰된 결과와 공격자의 의도 구별

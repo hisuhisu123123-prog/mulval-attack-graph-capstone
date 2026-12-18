@@ -1,0 +1,17 @@
+digraph G {
+	1 [label="1:execCode(net_gateway,root):0",shape=diamond];
+	2 [label="2:RULE 2 (remote exploit of a server program):0",shape=ellipse];
+	3 [label="3:netAccess(net_gateway,anyProtocol,anyPort):0",shape=diamond];
+	4 [label="4:RULE 6 (direct network access):0",shape=ellipse];
+	5 [label="5:hacl(internet,net_gateway,anyProtocol,anyPort):1",shape=box];
+	6 [label="6:attackerLocated(internet):1",shape=box];
+	7 [label="7:networkServiceInfo(net_gateway,external_remote_services,anyProtocol,anyPort,root):1",shape=box];
+	8 [label="8:vulExists(net_gateway,'MITRE-T0822',external_remote_services,remoteExploit,privEscalation):1",shape=box];
+	5 -> 	4;
+	6 -> 	4;
+	4 -> 	3;
+	3 -> 	2;
+	7 -> 	2;
+	8 -> 	2;
+	2 -> 	1;
+}

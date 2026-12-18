@@ -1,0 +1,10 @@
+1,"execCode(file_srv,root)","OR",0
+2,"RULE 2 (remote exploit of a server program)","AND",0
+3,"netAccess(file_srv,anyProtocol,anyPort)","OR",0
+4,"RULE 5 (multi-hop access)","AND",0
+5,"hacl(file_srv,file_srv,anyProtocol,anyPort)","LEAF",1
+6,"RULE 6 (direct network access)","AND",0
+7,"attackerLocated(file_srv)","LEAF",1
+8,"RULE 7 (direct on-host access)","AND",0
+9,"networkServiceInfo(file_srv,unknown_svc,anyProtocol,anyPort,root)","LEAF",1
+10,"vulExists(file_srv,'VCDB-INITIAL-ACCESS',unknown_svc,remoteExploit,privEscalation)","LEAF",1

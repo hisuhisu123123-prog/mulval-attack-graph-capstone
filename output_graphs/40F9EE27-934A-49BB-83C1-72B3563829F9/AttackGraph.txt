@@ -1,0 +1,56 @@
+1,"execCode(srv,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(srv,'VCDB-MAL-EXEC',local_system,localExploit,privEscalation)","LEAF",1
+2,3,-1
+2,1,-1
+1,2,-1
+4,"RULE 1 (local exploit)","AND",0
+4,3,-1
+5,"execCode(srv,user)","OR",0
+6,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+7,"canAccessHost(srv)","OR",0
+8,"RULE 8 (Access a host through executing code on the machine)","AND",0
+8,1,-1
+7,8,-1
+9,"RULE 8 (Access a host through executing code on the machine)","AND",0
+9,5,-1
+7,9,-1
+6,7,-1
+10,"hasAccount(victim_user,srv,user)","LEAF",1
+6,10,-1
+11,"principalCompromised(victim_user)","OR",0
+12,"RULE 11 (password sniffing)","AND",0
+12,1,-1
+12,10,-1
+11,12,-1
+13,"RULE 12 (password sniffing)","AND",0
+13,5,-1
+13,10,-1
+11,13,-1
+6,11,-1
+5,6,-1
+14,"RULE 2 (remote exploit of a server program)","AND",0
+15,"netAccess(srv,anyProtocol,anyPort)","OR",0
+16,"RULE 6 (direct network access)","AND",0
+17,"hacl(internet,srv,anyProtocol,anyPort)","LEAF",1
+16,17,-1
+18,"attackerLocated(internet)","LEAF",1
+16,18,-1
+15,16,-1
+14,15,-1
+19,"networkServiceInfo(srv,local_service,anyProtocol,anyPort,user)","LEAF",1
+14,19,-1
+20,"vulExists(srv,'VCDB-MISUSE-ABUSE',local_service,remoteExploit,privEscalation)","LEAF",1
+14,20,-1
+5,14,-1
+4,5,-1
+1,4,-1
+21,"RULE 4 (Trojan horse installation)","AND",0
+22,"accessFile(srv,write,stored_data)","OR",0
+23,"RULE 10 (execCode implies file access)","AND",0
+24,"canAccessFile(srv,user,write,stored_data)","LEAF",1
+23,24,-1
+23,5,-1
+22,23,-1
+21,22,-1
+1,21,-1

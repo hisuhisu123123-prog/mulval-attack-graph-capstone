@@ -1,0 +1,23 @@
+import csv
+from pathlib import Path
+
+datalog_dir = Path.home() / "mulval" / "parser" / "output_datalog"
+p_files = sorted(datalog_dir.glob("*.P"))
+
+rows = []
+for p in p_files:
+    lines = p.read_text(encoding="utf-8", errors="ignore").splitlines()
+    non_empty = [ln.strip() for ln in lines if ln.strip() and not ln.strip().startswith("%")]
+    rows.append({
+        "filename": p.name,
+        "fact_lines": len(non_empty),
+        "file_size_bytes": p.stat().st_size,
+    })
+
+out_csv = Path.home() / "mulval" / "parser" / "experiment_summary.csv"
+with out_csv.open("w", newline="", encoding="utf-8") as f:
+    writer = csv.DictWriter(f, fieldnames=["filename", "fact_lines", "file_size_bytes"])
+    writer.writeheader()
+    writer.writerows(rows)
+
+print(f"총 .P 파일 수: {len(rows)}개 -> {out_csv} 저장 완료")

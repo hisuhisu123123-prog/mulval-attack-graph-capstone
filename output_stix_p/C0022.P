@@ -1,0 +1,14 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+
+hacl(internet, dmz_web, anyProtocol, anyPort).
+networkServiceInfo(dmz_web, spearphishing_via_service, anyProtocol, anyPort, root).
+vulExists(dmz_web, 'MITRE-T1566.003', spearphishing_via_service).
+vulProperty('MITRE-T1566.003', remoteExploit, privEscalation).
+
+hacl(dmz_web, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, internal_spearphishing, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T1534', internal_spearphishing).
+vulProperty('MITRE-T1534', remoteExploit, privEscalation).
+
+dataLocated(net_gateway, 'exfiltrated_data').

@@ -1,0 +1,23 @@
+digraph G {
+	1 [label="1:accessFile(db_srv,read,transmitted_unencrypted_data):0",shape=diamond];
+	2 [label="2:RULE 10 (execCode implies file access):0",shape=ellipse];
+	3 [label="3:canAccessFile(db_srv,user,read,transmitted_unencrypted_data):1",shape=box];
+	4 [label="4:execCode(db_srv,user):0",shape=diamond];
+	5 [label="5:RULE 2 (remote exploit of a server program):0",shape=ellipse];
+	6 [label="6:netAccess(db_srv,anyProtocol,anyPort):0",shape=diamond];
+	7 [label="7:RULE 6 (direct network access):0",shape=ellipse];
+	8 [label="8:hacl(internet,db_srv,anyProtocol,anyPort):1",shape=box];
+	9 [label="9:attackerLocated(internet):1",shape=box];
+	10 [label="10:networkServiceInfo(db_srv,web_application,anyProtocol,anyPort,user):1",shape=box];
+	11 [label="11:vulExists(db_srv,'VCDB-IN-INFILTRATE',web_application,remoteExploit,privEscalation):1",shape=box];
+	3 -> 	2;
+	8 -> 	7;
+	9 -> 	7;
+	7 -> 	6;
+	6 -> 	5;
+	10 -> 	5;
+	11 -> 	5;
+	5 -> 	4;
+	4 -> 	2;
+	2 -> 	1;
+}

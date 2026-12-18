@@ -1,0 +1,17 @@
+1,"accessFile(tablet,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(tablet,user,read,stored_data)","LEAF",1
+4,"execCode(tablet,user)","OR",0
+5,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+6,"canAccessHost(tablet)","OR",0
+7,"RULE 8 (Access a host through executing code on the machine)","AND",0
+8,"hasAccount(victim_user,tablet,user)","LEAF",1
+9,"principalCompromised(victim_user)","OR",0
+10,"RULE 12 (password sniffing)","AND",0
+11,"RULE 2 (remote exploit of a server program)","AND",0
+12,"netAccess(tablet,anyProtocol,anyPort)","OR",0
+13,"RULE 6 (direct network access)","AND",0
+14,"hacl(internet,tablet,anyProtocol,anyPort)","LEAF",1
+15,"attackerLocated(internet)","LEAF",1
+16,"networkServiceInfo(tablet,local_service,anyProtocol,anyPort,user)","LEAF",1
+17,"vulExists(tablet,'VCDB-MISUSE-ABUSE',local_service,remoteExploit,privEscalation)","LEAF",1

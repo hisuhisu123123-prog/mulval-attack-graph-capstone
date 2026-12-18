@@ -1,0 +1,93 @@
+{
+  "scenario_id": "FICTIONAL-2026-001",
+  "scenario_title": "가상 웹 서비스 침해 사례",
+  "fictional": true,
+  "notice": "교육·파서 테스트용으로 만든 완전한 가상 시나리오이며 실제 기관, 시스템, 취약점 악용 사례를 나타내지 않습니다.",
+  "attack_start": {
+    "actor": "외부 공격자",
+    "initial_position": "인터넷에 연결된 외부 네트워크",
+    "access_vector": "외부에서 접근 가능한 웹 서비스"
+  },
+  "target_host": {
+    "hostname": "web-01.example.test",
+    "ip_address": "192.0.2.10",
+    "role": "가상 웹 서버",
+    "network_zone": "DMZ"
+  },
+  "accessible_services": [
+    {
+      "name": "HTTPS",
+      "protocol": "TCP",
+      "port": 443,
+      "exposure": "외부에서 접근 가능"
+    }
+  ],
+  "vulnerability_or_conditions": [
+    {
+      "condition_id": "FICTIONAL-COND-01",
+      "type": "가상 애플리케이션 입력 검증 결함",
+      "description": "테스트 시나리오에서 웹 애플리케이션이 특정 입력을 안전하게 처리하지 못한다고 가정한다.",
+      "preconditions": [
+        "대상 웹 서비스가 외부에 공개되어 있음",
+        "가상 애플리케이션 결함이 존재한다고 가정함"
+      ],
+      "real_cve": false
+    }
+  ],
+  "attack_stages": [
+    {
+      "stage_id": "S1",
+      "name": "외부 웹 서비스 접근",
+      "description": "공격자가 공개된 웹 서비스에 도달한다.",
+      "requires": ["외부에서 HTTPS 접근 가능"],
+      "produces": ["웹 애플리케이션 요청 처리 상태"],
+      "next_stage_ids": ["S2"]
+    },
+    {
+      "stage_id": "S2",
+      "name": "가상 애플리케이션 결함 악용 가정",
+      "description": "시나리오상 입력 검증 결함이 악용되어 제한된 애플리케이션 접근이 발생한다고 가정한다.",
+      "condition_id": "FICTIONAL-COND-01",
+      "requires": ["S1", "FICTIONAL-COND-01"],
+      "produces": ["제한된 애플리케이션 계정 접근"],
+      "next_stage_ids": ["S3"]
+    },
+    {
+      "stage_id": "S3",
+      "name": "권한 범위 확인",
+      "description": "획득된 애플리케이션 계정의 접근 범위를 확인한다.",
+      "requires": ["S2"],
+      "produces": ["애플리케이션 계정 권한 확인"],
+      "next_stage_ids": ["S4"]
+    },
+    {
+      "stage_id": "S4",
+      "name": "가상 데이터 접근 목표 도달",
+      "description": "시나리오의 최종 목표로 지정된 가상 테스트 데이터에 접근한다.",
+      "requires": ["S3"],
+      "produces": ["테스트 데이터 접근 상태"],
+      "next_stage_ids": []
+    }
+  ],
+  "stage_relationships": [
+    {"from": "S1", "to": "S2", "relationship": "precedes"},
+    {"from": "S2", "to": "S3", "relationship": "precedes"},
+    {"from": "S3", "to": "S4", "relationship": "precedes"}
+  ],
+  "obtained_privilege": {
+    "name": "제한된 애플리케이션 계정",
+    "scope": "웹 애플리케이션 내부의 제한된 권한",
+    "host": "web-01.example.test",
+    "is_admin": false
+  },
+  "final_goal": {
+    "objective": "가상 테스트 데이터에 대한 접근 상태 확인",
+    "target": "web-01.example.test의 테스트용 데이터 영역",
+    "success_condition": "테스트 데이터 접근이 기록된 것으로 간주됨"
+  },
+  "assumptions": [
+    "모든 호스트와 주소는 문서용 예시 값이다.",
+    "취약점 조건은 가상이며 실제 CVE나 실제 공격 절차를 설명하지 않는다.",
+    "단계 간 연결은 시나리오의 가정이며 실제 사건의 증거가 아니다."
+  ]
+}

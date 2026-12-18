@@ -1,0 +1,10 @@
+1,"accessFile(ics,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(ics,user,read,stored_data)","LEAF",1
+4,"execCode(ics,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(ics,anyProtocol,anyPort)","OR",0
+7,"RULE 7 (direct on-host access)","AND",0
+8,"attackerLocated(ics)","LEAF",1
+9,"networkServiceInfo(ics,desktop_sharing_software,anyProtocol,anyPort,user)","LEAF",1
+10,"vulExists(ics,'VCDB-HACK-USE_OF_STOLEN_CREDS',desktop_sharing_software,remoteExploit,privEscalation)","LEAF",1

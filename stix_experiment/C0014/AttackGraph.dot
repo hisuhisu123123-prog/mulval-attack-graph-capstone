@@ -1,0 +1,31 @@
+digraph G {
+	1 [label="1:execCode(net_gateway,root):0",shape=diamond];
+	2 [label="2:RULE 2 (remote exploit of a server program):0",shape=ellipse];
+	3 [label="3:netAccess(net_gateway,anyProtocol,anyPort):0",shape=diamond];
+	4 [label="4:RULE 5 (multi-hop access):0",shape=ellipse];
+	5 [label="5:hacl(dmz_web,net_gateway,anyProtocol,anyPort):1",shape=box];
+	6 [label="6:execCode(dmz_web,root):0",shape=diamond];
+	7 [label="7:RULE 2 (remote exploit of a server program):0",shape=ellipse];
+	8 [label="8:netAccess(dmz_web,anyProtocol,anyPort):0",shape=diamond];
+	9 [label="9:RULE 6 (direct network access):0",shape=ellipse];
+	10 [label="10:hacl(internet,dmz_web,anyProtocol,anyPort):1",shape=box];
+	11 [label="11:attackerLocated(internet):1",shape=box];
+	12 [label="12:networkServiceInfo(dmz_web,exploit_public_facing_application,anyProtocol,anyPort,root):1",shape=box];
+	13 [label="13:vulExists(dmz_web,'MITRE-T1190',exploit_public_facing_application,remoteExploit,privEscalation):1",shape=box];
+	14 [label="14:networkServiceInfo(net_gateway,smb_windows_admin_shares,anyProtocol,anyPort,root):1",shape=box];
+	15 [label="15:vulExists(net_gateway,'MITRE-T1021.002',smb_windows_admin_shares,remoteExploit,privEscalation):1",shape=box];
+	5 -> 	4;
+	10 -> 	9;
+	11 -> 	9;
+	9 -> 	8;
+	8 -> 	7;
+	12 -> 	7;
+	13 -> 	7;
+	7 -> 	6;
+	6 -> 	4;
+	4 -> 	3;
+	3 -> 	2;
+	14 -> 	2;
+	15 -> 	2;
+	2 -> 	1;
+}

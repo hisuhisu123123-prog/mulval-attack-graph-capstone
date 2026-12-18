@@ -1,0 +1,55 @@
+[xsb_configuration loaded]
+[sysinitrc loaded]
+[xsbbrat loaded]
+
+XSB Version 5.1.0 (Green Tea) of October 3, 2026
+[x86_64-pc-linux-gnu 64 bits; mode: optimal; engine: slg-wam; scheduling: local]
+[Build date: 2026-10-07]
+
+| ?- [Compiling ./run]
+[run compiled, cpu time used: 0.006 seconds]
+[run loaded]
+[libmulval loaded]
+[translate loaded]
+[attack_trace loaded]
+[auxiliary loaded]
+[./running_rules.P dynamically loaded, cpu time used: 0.003 seconds]
+[./input.P dynamically loaded, cpu time used: 0.000 seconds]
+[/home/hisu/다운로드/mulval/src/analyzer/advances_notrim.P dynamically loaded, cpu time used: 0.000 seconds]
+@@@@@@@@@@@@@@Done transforming in mode dynamic_decl
+
+[./dynamic_decl.gen dynamically loaded, cpu time used: 0.000 seconds]
+@@@@@@@@@@@@@@Done transforming in mode completeTrace2
+
+@@@@@@@@@@@@@@Done transforming in mode completeTrace2
+
+@@@@@@@@@@@@@@Done transforming in mode stripExplanation
+
+Running attack simulation...
+++Error[XSB/Runtime/P]: [Existence (No predicate usermod : attackGoal / 1 exists)] []
+Forward Continuation...
+... machine:xsb_backtrace/1  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/machine.xwam
+... loader:load_pred1/2  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/loader.xwam
+... loader:load_pred0/2  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/loader.xwam
+... loader:load_pred/2  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/loader.xwam
+... attackGoal/1  From /home/hisu/mulval/parser/dynamic_decl.gen
+... standard:call/1  From /home/hisu/mulval/parser/standard
+... setof:findall/3  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/setof.xwam
+... attack_simulation_trace/1  From /home/hisu/다운로드/mulval/src/analyzer/attack_trace.xwam
+... mulval_run/0  From /home/hisu/다운로드/mulval/lib/libmulval.xwam
+... standard:call/1  From /home/hisu/mulval/parser/standard
+... standard:catch/3  From /home/hisu/mulval/parser/standard
+... standard:call/1  From /home/hisu/mulval/parser/standard
+... standard:catch/3  From /home/hisu/mulval/parser/standard
+... consult:reconsult0/3  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/consult.xwam
+... x_interp:_$call/1  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/x_interp.xwam
+... x_interp:call_query/1  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/x_interp.xwam
+... standard:call/1  From /home/hisu/mulval/parser/standard
+... standard:catch/3  From /home/hisu/mulval/parser/standard
+... x_interp:interpreter/0  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/x_interp.xwam
+... loader:ll_code_call/3  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/loader.xwam
+... loader:find_ofile_and_load/7  From /home/hisu/다운로드/XSB-5.1.0/XSB/syslib/loader.xwam
+... standard:call/1  From /home/hisu/mulval/parser/standard
+... standard:catch/3  From /home/hisu/mulval/parser/standard
+| ?- 
+End XSB (cputime 0.02 secs, elapsetime 0.07 secs)

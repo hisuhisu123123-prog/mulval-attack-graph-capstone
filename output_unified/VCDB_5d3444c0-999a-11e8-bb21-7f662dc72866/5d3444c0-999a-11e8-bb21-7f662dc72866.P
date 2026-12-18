@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(user_pc, root)).
+hacl(internet, user_pc, anyProtocol, anyPort).
+networkServiceInfo(user_pc, unknown_svc, anyProtocol, anyPort, user).
+vulExists(user_pc, 'VCDB-INITIAL-ACCESS', unknown_svc).
+vulProperty('VCDB-INITIAL-ACCESS', remoteExploit, privEscalation).
+localServiceInfo(user_pc, local_os, root).
+vulExists(user_pc, 'VCDB-MAL-RANSOMWARE', local_os).
+vulProperty('VCDB-MAL-RANSOMWARE', localExploit, privEscalation).
+dataLocated(user_pc, 'stored_data').

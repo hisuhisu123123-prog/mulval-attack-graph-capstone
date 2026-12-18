@@ -1,0 +1,19 @@
+1,"accessFile(payment_card,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(payment_card,user,read,stored_data)","LEAF",1
+4,"execCode(payment_card,user)","OR",0
+5,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+6,"canAccessHost(payment_card)","OR",0
+7,"RULE 8 (Access a host through executing code on the machine)","AND",0
+8,"hasAccount(victim_user,payment_card,user)","LEAF",1
+9,"principalCompromised(victim_user)","OR",0
+10,"RULE 12 (password sniffing)","AND",0
+11,"RULE 2 (remote exploit of a server program)","AND",0
+12,"netAccess(payment_card,anyProtocol,anyPort)","OR",0
+13,"RULE 5 (multi-hop access)","AND",0
+14,"hacl(payment_card,payment_card,anyProtocol,anyPort)","LEAF",1
+15,"RULE 6 (direct network access)","AND",0
+16,"attackerLocated(payment_card)","LEAF",1
+17,"RULE 7 (direct on-host access)","AND",0
+18,"networkServiceInfo(payment_card,email_client,anyProtocol,anyPort,user)","LEAF",1
+19,"vulExists(payment_card,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation)","LEAF",1

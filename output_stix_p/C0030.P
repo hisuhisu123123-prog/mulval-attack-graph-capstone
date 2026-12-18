@@ -1,0 +1,14 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+
+hacl(internet, dmz_web, anyProtocol, anyPort).
+networkServiceInfo(dmz_web, remote_services, anyProtocol, anyPort, root).
+vulExists(dmz_web, 'MITRE-T0886', remote_services).
+vulProperty('MITRE-T0886', remoteExploit, privEscalation).
+
+hacl(dmz_web, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, program_append, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T0843.003', program_append).
+vulProperty('MITRE-T0843.003', remoteExploit, privEscalation).
+
+dataLocated(net_gateway, 'system_integrity_target').

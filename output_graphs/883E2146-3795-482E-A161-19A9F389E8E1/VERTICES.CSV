@@ -1,0 +1,11 @@
+1,"accessFile(db_srv,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(db_srv,user,read,stored_data)","LEAF",1
+4,"execCode(db_srv,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(db_srv,anyProtocol,anyPort)","OR",0
+7,"RULE 6 (direct network access)","AND",0
+8,"hacl(internet,db_srv,anyProtocol,anyPort)","LEAF",1
+9,"attackerLocated(internet)","LEAF",1
+10,"networkServiceInfo(db_srv,desktop_sharing,anyProtocol,anyPort,user)","LEAF",1
+11,"vulExists(db_srv,'VCDB-IN-INFILTRATE',desktop_sharing,remoteExploit,privEscalation)","LEAF",1

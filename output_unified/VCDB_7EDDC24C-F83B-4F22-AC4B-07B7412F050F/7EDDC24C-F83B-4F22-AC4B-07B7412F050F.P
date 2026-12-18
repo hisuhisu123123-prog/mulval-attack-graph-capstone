@@ -1,0 +1,7 @@
+attackerLocated(db_srv).
+attackGoal(execCode(db_srv, root)).
+hacl(db_srv, db_srv, anyProtocol, anyPort).
+networkServiceInfo(db_srv, unknown_svc, anyProtocol, anyPort, root).
+vulExists(db_srv, None, unknown_svc).
+vulProperty(None, remoteExploit, privEscalation).
+dataLocated(db_srv, 'stored_data').

@@ -1,0 +1,16 @@
+1,"execCode(web_app,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(web_app,'VCDB-MAL-BACKDOOR_OR_C2',local_system,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(web_app,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(web_app,anyProtocol,anyPort)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,web_app,anyProtocol,anyPort)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(web_app,web_application,anyProtocol,anyPort,user)","LEAF",1
+12,"vulExists(web_app,'VCDB-HACK-USE_OF_STOLEN_CREDS',web_application,remoteExploit,privEscalation)","LEAF",1
+13,"RULE 4 (Trojan horse installation)","AND",0
+14,"accessFile(web_app,write,stored_data)","OR",0
+15,"RULE 10 (execCode implies file access)","AND",0
+16,"canAccessFile(web_app,user,write,stored_data)","LEAF",1

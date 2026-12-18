@@ -1,0 +1,7 @@
+attackerLocated(db_srv).
+attackGoal(execCode(db_srv, root)).
+hacl(db_srv, db_srv, tcp, 3306).
+networkServiceInfo(db_srv, unknown_svc, tcp, 3306, root).
+vulExists(db_srv, 'VCDB-INITIAL-ACCESS', unknown_svc).
+vulProperty('VCDB-INITIAL-ACCESS', remoteExploit, privEscalation).
+dataLocated(db_srv, 'stored_data').

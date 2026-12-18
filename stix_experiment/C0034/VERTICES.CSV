@@ -1,0 +1,12 @@
+1,"execCode(win_host,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(win_host,'MITRE-T1701.002',local_os,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(win_host,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(win_host,anyProtocol,anyPort)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,win_host,anyProtocol,anyPort)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(win_host,visual_basic,anyProtocol,anyPort,user)","LEAF",1
+12,"vulExists(win_host,'MITRE-T1701.004',visual_basic,remoteExploit,privEscalation)","LEAF",1

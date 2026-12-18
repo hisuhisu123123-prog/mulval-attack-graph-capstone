@@ -1,0 +1,7 @@
+attackerLocated(internet).
+attackGoal(execCode(web_app, root)).
+hacl(internet, web_app, tcp, 80).
+networkServiceInfo(web_app, partner, tcp, 80, root).
+vulExists(web_app, 'VCDB-HACK-USE_OF_STOLEN_CREDS', partner).
+vulProperty('VCDB-HACK-USE_OF_STOLEN_CREDS', remoteExploit, privEscalation).
+dataLocated(web_app, 'stored_data').

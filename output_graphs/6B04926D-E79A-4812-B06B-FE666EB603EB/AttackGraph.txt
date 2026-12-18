@@ -1,0 +1,36 @@
+1,"accessFile(code_repository,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(code_repository,user,read,stored_data)","LEAF",1
+2,3,-1
+4,"execCode(code_repository,user)","OR",0
+5,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+6,"canAccessHost(code_repository)","OR",0
+7,"RULE 8 (Access a host through executing code on the machine)","AND",0
+7,4,-1
+6,7,-1
+5,6,-1
+8,"hasAccount(victim_user,code_repository,user)","LEAF",1
+5,8,-1
+9,"principalCompromised(victim_user)","OR",0
+10,"RULE 12 (password sniffing)","AND",0
+10,4,-1
+10,8,-1
+9,10,-1
+5,9,-1
+4,5,-1
+11,"RULE 2 (remote exploit of a server program)","AND",0
+12,"netAccess(code_repository,anyProtocol,anyPort)","OR",0
+13,"RULE 6 (direct network access)","AND",0
+14,"hacl(internet,code_repository,anyProtocol,anyPort)","LEAF",1
+13,14,-1
+15,"attackerLocated(internet)","LEAF",1
+13,15,-1
+12,13,-1
+11,12,-1
+16,"networkServiceInfo(code_repository,email_client,anyProtocol,anyPort,user)","LEAF",1
+11,16,-1
+17,"vulExists(code_repository,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation)","LEAF",1
+11,17,-1
+4,11,-1
+2,4,-1
+1,2,-1

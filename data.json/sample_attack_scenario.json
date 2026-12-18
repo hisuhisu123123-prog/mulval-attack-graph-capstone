@@ -1,0 +1,93 @@
+{
+  "scenario_id": "demo-webserver-001",
+  "title": "가상 웹 서버 침해 시나리오",
+  "description": "학습 및 파서 테스트를 위한 가상의 예시이며 실제 시스템이나 취약점 정보를 나타내지 않습니다.",
+  "attack_start": {
+    "type": "external_attacker",
+    "description": "인터넷에서 접근하는 외부 공격자"
+  },
+  "target_host": {
+    "hostname": "web-01.example.test",
+    "ip_address": "192.0.2.10",
+    "role": "웹 서버"
+  },
+  "services": [
+    {
+      "name": "HTTPS",
+      "port": 443,
+      "protocol": "TCP",
+      "accessible_from": "external"
+    },
+    {
+      "name": "SSH",
+      "port": 22,
+      "protocol": "TCP",
+      "accessible_from": "internal_network"
+    }
+  ],
+  "conditions": [
+    {
+      "id": "condition-001",
+      "type": "vulnerability",
+      "identifier": "CVE-2099-00001",
+      "description": "테스트용 가상 취약점 식별자; 실제 CVE가 아님",
+      "prerequisite": "웹 서비스에 접근 가능해야 함"
+    },
+    {
+      "id": "condition-002",
+      "type": "misconfiguration",
+      "description": "테스트 환경에서 불필요한 권한이 부여된 웹 서비스 계정",
+      "prerequisite": "웹 서비스 계정으로 실행되는 프로세스가 존재함"
+    }
+  ],
+  "attack_stages": [
+    {
+      "stage_id": 1,
+      "name": "외부에서 웹 서비스 접근",
+      "description": "공격자가 공개된 HTTPS 서비스에 접근함",
+      "uses_condition": null,
+      "target": "web-01.example.test"
+    },
+    {
+      "stage_id": 2,
+      "name": "가상 취약점 악용",
+      "description": "테스트용 취약점 조건을 이용해 웹 서비스 계정 권한으로 실행 흐름을 확보함",
+      "uses_condition": "condition-001",
+      "target": "web-01.example.test"
+    },
+    {
+      "stage_id": 3,
+      "name": "권한 상승 조건 이용",
+      "description": "테스트용 잘못된 권한 설정을 이용해 관리자 권한을 획득함",
+      "uses_condition": "condition-002",
+      "target": "web-01.example.test"
+    },
+    {
+      "stage_id": 4,
+      "name": "최종 목표 도달",
+      "description": "가상 시나리오의 보호 대상 데이터에 접근 가능한 상태가 됨",
+      "uses_condition": null,
+      "target": "web-01.example.test"
+    }
+  ],
+  "stage_edges": [
+    {"from_stage": 1, "to_stage": 2},
+    {"from_stage": 2, "to_stage": 3},
+    {"from_stage": 3, "to_stage": 4}
+  ],
+  "obtained_privilege": {
+    "account": "web-service-user",
+    "level": "administrator",
+    "host": "web-01.example.test"
+  },
+  "final_goal": {
+    "type": "data_access",
+    "description": "가상 보호 대상 데이터에 접근 가능한 상태",
+    "target": "web-01.example.test"
+  },
+  "provenance": {
+    "source_type": "synthetic_example",
+    "user_supplied_fields": [],
+    "notes": "파서 구조 테스트용으로 작성한 가상 데이터"
+  }
+}

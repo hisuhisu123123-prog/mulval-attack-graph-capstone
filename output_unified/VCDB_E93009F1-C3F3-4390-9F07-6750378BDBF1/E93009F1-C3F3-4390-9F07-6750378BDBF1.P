@@ -1,0 +1,7 @@
+attackerLocated(file_srv).
+attackGoal(execCode(file_srv, root)).
+hacl(file_srv, file_srv, anyProtocol, anyPort).
+networkServiceInfo(file_srv, unknown_svc, anyProtocol, anyPort, root).
+vulExists(file_srv, 'VCDB-INITIAL-ACCESS', unknown_svc).
+vulProperty('VCDB-INITIAL-ACCESS', remoteExploit, privEscalation).
+dataLocated(file_srv, 'stored_data').

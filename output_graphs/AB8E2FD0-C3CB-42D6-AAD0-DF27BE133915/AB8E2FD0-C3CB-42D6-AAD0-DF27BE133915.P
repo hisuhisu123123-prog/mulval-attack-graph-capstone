@@ -1,0 +1,12 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(telephone).
+attackGoal(accessFile(telephone, read, 'stored_data')).
+
+/* [블록 2 대체] 사회공학(피싱)/권한 오남용(Misuse) 실행 경로 */
+hasAccount(victim_user, telephone, user).
+networkServiceInfo(telephone, local_service, anyProtocol, anyPort, user).
+vulExists(telephone, 'VCDB-MISUSE-ABUSE', local_service).
+vulProperty('VCDB-MISUSE-ABUSE', remoteExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(telephone, user, read, 'stored_data').

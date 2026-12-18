@@ -1,0 +1,12 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(internet).
+attackGoal(accessFile(file_srv, read, 'stored_data')).
+
+/* [블록 2] 네트워크 접근 및 원격/내부 침투 (RULE 6/7 -> RULE 2 연계) */
+hacl(internet, file_srv, anyProtocol, anyPort).
+networkServiceInfo(file_srv, other, anyProtocol, anyPort, user).
+vulExists(file_srv, 'VCDB-IN-INFILTRATE', other).
+vulProperty('VCDB-IN-INFILTRATE', remoteExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(file_srv, user, read, 'stored_data').

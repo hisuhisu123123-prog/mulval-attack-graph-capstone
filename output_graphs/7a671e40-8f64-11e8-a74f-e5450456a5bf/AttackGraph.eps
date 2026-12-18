@@ -1,0 +1,898 @@
+%!PS-Adobe-3.0
+%%Creator: graphviz version 14.1.2 (0)
+%%Title: G
+%%Pages: (atend)
+%%BoundingBox: (atend)
+%%EndComments
+save
+%%BeginProlog
+/DotDict 200 dict def
+DotDict begin
+
+/setupLatin1 {
+mark
+/EncodingVector 256 array def
+ EncodingVector 0
+
+ISOLatin1Encoding 0 255 getinterval putinterval
+EncodingVector 45 /hyphen put
+
+% Set up ISO Latin 1 character encoding
+/starnetISO {
+        dup dup findfont dup length dict begin
+        { 1 index /FID ne { def }{ pop pop } ifelse
+        } forall
+        /Encoding EncodingVector def
+        currentdict end definefont
+} def
+/Times-Roman starnetISO def
+/Times-Italic starnetISO def
+/Times-Bold starnetISO def
+/Times-BoldItalic starnetISO def
+/Helvetica starnetISO def
+/Helvetica-Oblique starnetISO def
+/Helvetica-Bold starnetISO def
+/Helvetica-BoldOblique starnetISO def
+/Courier starnetISO def
+/Courier-Oblique starnetISO def
+/Courier-Bold starnetISO def
+/Courier-BoldOblique starnetISO def
+cleartomark
+} bind def
+
+%%BeginResource: procset graphviz 0 0
+/coord-font-family /Times-Roman def
+/default-font-family /Times-Roman def
+/coordfont coord-font-family findfont 8 scalefont def
+
+/InvScaleFactor 1.0 def
+/set_scale {
+       dup 1 exch div /InvScaleFactor exch def
+       scale
+} bind def
+
+% styles
+/solid { [] 0 setdash } bind def
+/dashed { [9 InvScaleFactor mul dup ] 0 setdash } bind def
+/dotted { [1 InvScaleFactor mul 6 InvScaleFactor mul] 0 setdash } bind def
+/invis {/fill {newpath} def /stroke {newpath} def /show {pop newpath} def} bind def
+/bold { 2 setlinewidth } bind def
+/filled { } bind def
+/unfilled { } bind def
+/rounded { } bind def
+/diagonals { } bind def
+/tapered { } bind def
+
+% hooks for setting color 
+/nodecolor { sethsbcolor } bind def
+/edgecolor { sethsbcolor } bind def
+/graphcolor { sethsbcolor } bind def
+/nopcolor {pop pop pop} bind def
+
+/beginpage {	% i j npages
+	/npages exch def
+	/j exch def
+	/i exch def
+	/str 10 string def
+	npages 1 gt {
+		gsave
+			coordfont setfont
+			0 0 moveto
+			(\() show i str cvs show (,) show j str cvs show (\)) show
+		grestore
+	} if
+} bind def
+
+/set_font {
+	findfont exch
+	scalefont setfont
+} def
+
+% draw text fitted to its expected width
+/alignedtext {			% width text
+	/text exch def
+	/width exch def
+	gsave
+		width 0 gt {
+			[] 0 setdash
+			text stringwidth pop width exch sub text length div 0 text ashow
+		} if
+	grestore
+} def
+
+/boxprim {				% xcorner ycorner xsize ysize
+		4 2 roll
+		moveto
+		2 copy
+		exch 0 rlineto
+		0 exch rlineto
+		pop neg 0 rlineto
+		closepath
+} bind def
+
+/ellipse_path {
+	/ry exch def
+	/rx exch def
+	/y exch def
+	/x exch def
+	matrix currentmatrix
+	newpath
+	x y translate
+	rx ry scale
+	0 0 1 0 360 arc
+	setmatrix
+} bind def
+
+/endpage { showpage } bind def
+/showpage { } def
+
+/layercolorseq
+	[	% layer color sequence - darkest to lightest
+		[0 0 0]
+		[.2 .8 .8]
+		[.4 .8 .8]
+		[.6 .8 .8]
+		[.8 .8 .8]
+	]
+def
+
+/layerlen layercolorseq length def
+
+/setlayer {/maxlayer exch def /curlayer exch def
+	layercolorseq curlayer 1 sub layerlen mod get
+	aload pop sethsbcolor
+	/nodecolor {nopcolor} def
+	/edgecolor {nopcolor} def
+	/graphcolor {nopcolor} def
+} bind def
+
+/onlayer { curlayer ne {invis} if } def
+
+/onlayers {
+	/myupper exch def
+	/mylower exch def
+	curlayer mylower lt
+	curlayer myupper gt
+	or
+	{invis} if
+} def
+
+/curlayer 0 def
+
+%%EndResource
+%%EndProlog
+%%BeginSetup
+14 default-font-family set_font
+% /arrowlength 10 def
+% /arrowwidth 5 def
+
+% make sure pdfmark is harmless for PS-interpreters other than Distiller
+/pdfmark where {pop} {userdict /pdfmark /cleartomark load put} ifelse
+% make '<<' and '>>' safe on PS Level 1 devices
+/languagelevel where {pop languagelevel}{1} ifelse
+2 lt {
+    userdict (<<) cvn ([) cvn load put
+    userdict (>>) cvn ([) cvn load put
+} if
+
+%%EndSetup
+setupLatin1
+%%Page: 1 1
+%%PageBoundingBox: 36 36 4146 296
+%%PageOrientation: Portrait
+0 0 1 beginpage
+gsave
+36 36 4110 260 boxprim clip newpath
+1 1 set_scale 0 rotate 40 40 translate
+% 1
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 342.503 108 moveto
+0 90 lineto
+342.503 72 lineto
+685.005 90 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+177.878 85.325 moveto 329.25 (1:accessFile\(payment_card,read,other_data\):0) alignedtext
+grestore
+% 2
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+342.503 162 227.455 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+188.378 157.325 moveto 308.25 (2:RULE 10 \(execCode implies file access\):0) alignedtext
+grestore
+% 2->1
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 342.503 143.697 moveto
+342.503 136.407 342.503 127.726 342.503 119.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 346.003 119.618 moveto
+342.503 109.618 lineto
+339.003 119.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 346.003 119.618 moveto
+342.503 109.618 lineto
+339.003 119.618 lineto
+closepath stroke
+grestore
+% 3
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 545.503 252 moveto
+139.503 252 lineto
+139.503 216 lineto
+545.503 216 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+147.503 229.325 moveto 390 (3:canAccessFile\(payment_card,user,read,other_data\):1) alignedtext
+grestore
+% 3->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 342.503 215.697 moveto
+342.503 208.407 342.503 199.726 342.503 191.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 346.003 191.618 moveto
+342.503 181.618 lineto
+339.003 191.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 346.003 191.618 moveto
+342.503 181.618 lineto
+339.003 191.618 lineto
+closepath stroke
+grestore
+% 4
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1366.503 252 moveto
+1110.308 234 lineto
+1366.503 216 lineto
+1622.698 234 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1245.378 229.325 moveto 242.25 (4:execCode\(payment_card,user\):0) alignedtext
+grestore
+% 4->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1238.355 224.542 moveto
+1082.589 214.222 811.742 196.149 579.503 180 curveto
+559.445 178.605 538.434 177.125 517.56 175.643 curveto
+stroke
+0 0 0 edgecolor
+newpath 518.057 172.17 moveto
+507.834 174.952 lineto
+517.561 179.152 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 518.057 172.17 moveto
+507.834 174.952 lineto
+517.561 179.152 lineto
+closepath stroke
+grestore
+% 7
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+936.503 162 348.46 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+696.128 157.325 moveto 480.75 (7:RULE 8 \(Access a host through executing code on the machine\):0) alignedtext
+grestore
+% 4->7
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1291.602 220.807 moveto
+1224.864 209.943 1126.225 193.885 1049.833 181.449 curveto
+stroke
+0 0 0 edgecolor
+newpath 1050.657 178.037 moveto
+1040.224 179.885 lineto
+1049.532 184.946 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1050.657 178.037 moveto
+1040.224 179.885 lineto
+1049.532 184.946 lineto
+closepath stroke
+grestore
+% 10
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+1619.503 162 180.631 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1498.753 157.325 moveto 241.5 (10:RULE 12 \(password sniffing\):0) alignedtext
+grestore
+% 4->10
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1416.79 219.087 moveto
+1454.623 208.619 1506.957 194.139 1548.973 182.514 curveto
+stroke
+0 0 0 edgecolor
+newpath 1549.808 185.915 moveto
+1558.513 179.875 lineto
+1547.942 179.168 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1549.808 185.915 moveto
+1558.513 179.875 lineto
+1547.942 179.168 lineto
+closepath stroke
+grestore
+% 13
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+3122.503 162 169.583 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+3009.628 157.325 moveto 225.75 (13:RULE 5 \(multi-hop access\):0) alignedtext
+grestore
+% 4->13
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1503.869 225.186 moveto
+1560.154 222.113 1625.943 218.685 1685.503 216 curveto
+2142.195 195.411 2680.803 177.158 2950.461 168.435 curveto
+stroke
+0 0 0 edgecolor
+newpath 2950.518 171.935 moveto
+2960.4 168.114 lineto
+2950.292 164.938 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 2950.518 171.935 moveto
+2960.4 168.114 lineto
+2950.292 164.938 lineto
+closepath stroke
+grestore
+% 5
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+1500.503 18 551.012 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1115.753 13.325 moveto 769.5 (5:RULE 0 \(When a principal is compromised any machine he has an account on will also be compromised\):0) alignedtext
+grestore
+% 5->4
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1401.164 36.139 moveto
+1363.014 44.918 1325.856 56.959 1314.503 72 curveto
+1283.283 113.358 1319.785 174.171 1345.498 207.985 curveto
+stroke
+0 0 0 edgecolor
+newpath 1342.534 209.877 moveto
+1351.464 215.578 lineto
+1348.038 205.553 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1342.534 209.877 moveto
+1351.464 215.578 lineto
+1348.038 205.553 lineto
+closepath stroke
+grestore
+% 6
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 993.503 108 moveto
+735.076 90 lineto
+993.503 72 lineto
+1251.93 90 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+871.253 85.325 moveto 244.5 (6:canAccessHost\(payment_card\):0) alignedtext
+grestore
+% 6->5
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1077.508 77.402 moveto
+1155.986 66.566 1274.461 50.209 1366.082 37.559 curveto
+stroke
+0 0 0 edgecolor
+newpath 1366.475 41.038 moveto
+1375.902 36.203 lineto
+1365.517 34.104 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1366.475 41.038 moveto
+1375.902 36.203 lineto
+1365.517 34.104 lineto
+closepath stroke
+grestore
+% 7->6
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 950.593 143.697 moveto
+957.417 135.316 965.737 125.098 973.228 115.899 curveto
+stroke
+0 0 0 edgecolor
+newpath 975.8 118.283 moveto
+979.401 108.318 lineto
+970.372 113.863 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 975.8 118.283 moveto
+979.401 108.318 lineto
+970.372 113.863 lineto
+closepath stroke
+grestore
+% 8
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 2052.128 252 moveto
+1694.878 252 lineto
+1694.878 216 lineto
+2052.128 216 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1702.878 229.325 moveto 341.25 (8:hasAccount\(victim_user,payment_card,user\):1) alignedtext
+grestore
+% 8->5
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1888.66 215.505 moveto
+1914.689 183.302 1961.662 114.093 1924.503 72 curveto
+1910.878 56.567 1829.352 44.553 1741.371 35.894 curveto
+stroke
+0 0 0 edgecolor
+newpath 1741.848 32.424 moveto
+1731.558 34.947 lineto
+1741.175 39.392 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1741.848 32.424 moveto
+1731.558 34.947 lineto
+1741.175 39.392 lineto
+closepath stroke
+grestore
+% 8->10
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1810.063 215.517 moveto
+1773.552 205.455 1727.599 192.79 1689.967 182.419 curveto
+stroke
+0 0 0 edgecolor
+newpath 1691.113 179.105 moveto
+1680.542 179.822 lineto
+1689.253 185.853 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1691.113 179.105 moveto
+1680.542 179.822 lineto
+1689.253 185.853 lineto
+closepath stroke
+grestore
+% 9
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1619.503 108 moveto
+1323.874 90 lineto
+1619.503 72 lineto
+1915.131 90 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1478.503 85.325 moveto 282 (9:principalCompromised\(victim_user\):0) alignedtext
+grestore
+% 9->5
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1592.797 73.291 moveto
+1577.216 64.125 1557.271 52.393 1539.912 42.182 curveto
+stroke
+0 0 0 edgecolor
+newpath 1541.741 39.197 moveto
+1531.347 37.144 lineto
+1538.192 45.231 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1541.741 39.197 moveto
+1531.347 37.144 lineto
+1538.192 45.231 lineto
+closepath stroke
+grestore
+% 10->9
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1619.503 143.697 moveto
+1619.503 136.407 1619.503 127.726 1619.503 119.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 1623.003 119.618 moveto
+1619.503 109.618 lineto
+1616.003 119.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1623.003 119.618 moveto
+1619.503 109.618 lineto
+1616.003 119.618 lineto
+closepath stroke
+grestore
+% 11
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+2417.503 18 262.178 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+2238.628 13.325 moveto 357.75 (11:RULE 2 \(remote exploit of a server program\):0) alignedtext
+grestore
+% 11->4
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 2210.363 29.364 moveto
+2142.257 36.956 2066.994 49.927 2000.503 72 curveto
+1907.949 102.725 1902.168 149.615 1809.503 180 curveto
+1728.047 206.709 1634.228 220.23 1553.958 226.974 curveto
+stroke
+0 0 0 edgecolor
+newpath 1553.918 223.466 moveto
+1544.233 227.76 lineto
+1554.482 230.443 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1553.918 223.466 moveto
+1544.233 227.76 lineto
+1554.482 230.443 lineto
+closepath stroke
+grestore
+% 12
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 3708.503 108 moveto
+3328.054 90 lineto
+3708.503 72 lineto
+4088.951 90 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+3524.753 85.325 moveto 367.5 (12:netAccess\(payment_card,anyProtocol,anyPort\):0) alignedtext
+grestore
+% 12->11
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3536.401 79.668 moveto
+3302.101 66.964 2882.977 44.239 2629.552 30.498 curveto
+stroke
+0 0 0 edgecolor
+newpath 2630.047 27.019 moveto
+2619.872 29.973 lineto
+2629.667 34.009 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 2630.047 27.019 moveto
+2619.872 29.973 lineto
+2629.667 34.009 lineto
+closepath stroke
+grestore
+% 13->12
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3232.037 147.916 moveto
+3334.796 135.641 3487.932 117.348 3592.684 104.835 curveto
+stroke
+0 0 0 edgecolor
+newpath 3592.92 108.332 moveto
+3602.435 103.67 lineto
+3592.09 101.381 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3592.92 108.332 moveto
+3602.435 103.67 lineto
+3592.09 101.381 lineto
+closepath stroke
+grestore
+% 14
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 3346.753 252 moveto
+2900.253 252 lineto
+2900.253 216 lineto
+3346.753 216 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+2908.253 229.325 moveto 430.5 (14:hacl\(payment_card,payment_card,anyProtocol,anyPort\):1) alignedtext
+grestore
+% 14->13
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3123.255 215.697 moveto
+3123.151 208.407 3123.027 199.726 3122.91 191.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 3126.411 191.567 moveto
+3122.769 181.618 lineto
+3119.412 191.667 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3126.411 191.567 moveto
+3122.769 181.618 lineto
+3119.412 191.667 lineto
+closepath stroke
+grestore
+% 15
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+3505.503 162 195.362 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+3374.253 157.325 moveto 262.5 (15:RULE 6 \(direct network access\):0) alignedtext
+grestore
+% 14->15
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3218.912 215.517 moveto
+3277.042 204.864 3351.088 191.296 3409.353 180.619 curveto
+stroke
+0 0 0 edgecolor
+newpath 3409.719 184.11 moveto
+3418.924 178.865 lineto
+3408.457 177.225 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3409.719 184.11 moveto
+3418.924 178.865 lineto
+3408.457 177.225 lineto
+closepath stroke
+grestore
+% 15->12
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3554.385 144.144 moveto
+3584.294 133.831 3622.629 120.611 3653.584 109.938 curveto
+stroke
+0 0 0 edgecolor
+newpath 3654.455 113.339 moveto
+3662.768 106.771 lineto
+3652.173 106.722 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3654.455 113.339 moveto
+3662.768 106.771 lineto
+3652.173 106.722 lineto
+closepath stroke
+grestore
+% 16
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 3846.753 252 moveto
+3568.253 252 lineto
+3568.253 216 lineto
+3846.753 216 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+3576.253 229.325 moveto 262.5 (16:attackerLocated\(payment_card\):1) alignedtext
+grestore
+% 16->15
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3657.051 215.517 moveto
+3629.054 205.815 3594.076 193.694 3564.78 183.542 curveto
+stroke
+0 0 0 edgecolor
+newpath 3566.292 180.362 moveto
+3555.697 180.394 lineto
+3564 186.976 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3566.292 180.362 moveto
+3555.697 180.394 lineto
+3564 186.976 lineto
+closepath stroke
+grestore
+% 17
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+3910.503 162 191.153 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+3782.253 157.325 moveto 256.5 (17:RULE 7 \(direct on-host access\):0) alignedtext
+grestore
+% 16->17
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3758.204 215.517 moveto
+3786.444 205.779 3821.752 193.604 3851.26 183.429 curveto
+stroke
+0 0 0 edgecolor
+newpath 3852.101 186.841 moveto
+3860.414 180.272 lineto
+3849.819 180.223 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3852.101 186.841 moveto
+3860.414 180.272 lineto
+3849.819 180.223 lineto
+closepath stroke
+grestore
+% 17->12
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 3861.862 144.144 moveto
+3832.204 133.867 3794.221 120.704 3763.476 110.05 curveto
+stroke
+0 0 0 edgecolor
+newpath 3764.953 106.858 moveto
+3754.358 106.891 lineto
+3762.661 113.472 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 3764.953 106.858 moveto
+3754.358 106.891 lineto
+3762.661 113.472 lineto
+closepath stroke
+grestore
+% 18
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 2587.378 108 moveto
+2009.628 108 lineto
+2009.628 72 lineto
+2587.378 72 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+2017.628 85.325 moveto 561.75 (18:networkServiceInfo\(payment_card,email_client,anyProtocol,anyPort,user\):1) alignedtext
+grestore
+% 18->11
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 2328.224 71.517 moveto
+2343.389 62.596 2362.031 51.631 2378.35 42.031 curveto
+stroke
+0 0 0 edgecolor
+newpath 2380.01 45.115 moveto
+2386.855 37.028 lineto
+2376.461 39.081 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 2380.01 45.115 moveto
+2386.855 37.028 lineto
+2376.461 39.081 lineto
+closepath stroke
+grestore
+% 19
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 3309.753 108 moveto
+2605.253 108 lineto
+2605.253 72 lineto
+3309.753 72 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+2613.253 85.325 moveto 688.5 (19:vulExists\(payment_card,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation\):1) alignedtext
+grestore
+% 19->11
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 2822.631 71.517 moveto
+2738.707 60.638 2631.314 46.716 2548.187 35.941 curveto
+stroke
+0 0 0 edgecolor
+newpath 2548.751 32.484 moveto
+2538.384 34.67 lineto
+2547.851 39.426 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 2548.751 32.484 moveto
+2538.384 34.67 lineto
+2547.851 39.426 lineto
+closepath stroke
+grestore
+endpage
+showpage
+grestore
+%%PageTrailer
+%%EndPage: 1
+%%Trailer
+%%Pages: 1
+%%BoundingBox: 36 36 4146 296
+end
+restore
+%%EOF

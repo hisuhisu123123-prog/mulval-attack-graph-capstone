@@ -1,0 +1,10 @@
+1,"execCode(db_srv,root)","OR",0
+2,"RULE 2 (remote exploit of a server program)","AND",0
+3,"netAccess(db_srv,tcp,3306)","OR",0
+4,"RULE 5 (multi-hop access)","AND",0
+5,"hacl(db_srv,db_srv,tcp,3306)","LEAF",1
+6,"RULE 6 (direct network access)","AND",0
+7,"attackerLocated(db_srv)","LEAF",1
+8,"RULE 7 (direct on-host access)","AND",0
+9,"networkServiceInfo(db_srv,unknown_svc,tcp,3306,root)","LEAF",1
+10,"vulExists(db_srv,'VCDB-INITIAL-ACCESS',unknown_svc,remoteExploit,privEscalation)","LEAF",1

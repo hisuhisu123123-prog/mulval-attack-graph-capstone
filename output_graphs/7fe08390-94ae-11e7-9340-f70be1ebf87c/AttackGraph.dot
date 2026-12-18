@@ -1,0 +1,38 @@
+digraph G {
+	1 [label="1:accessFile(mail_srv,read,stored_data):0",shape=diamond];
+	2 [label="2:RULE 10 (execCode implies file access):0",shape=ellipse];
+	3 [label="3:canAccessFile(mail_srv,user,read,stored_data):1",shape=box];
+	4 [label="4:execCode(mail_srv,user):0",shape=diamond];
+	5 [label="5:RULE 0 (When a principal is compromised any machine he has an account on will also be compromised):0",shape=ellipse];
+	6 [label="6:canAccessHost(mail_srv):0",shape=diamond];
+	7 [label="7:RULE 8 (Access a host through executing code on the machine):0",shape=ellipse];
+	8 [label="8:hasAccount(victim_user,mail_srv,user):1",shape=box];
+	9 [label="9:principalCompromised(victim_user):0",shape=diamond];
+	10 [label="10:RULE 12 (password sniffing):0",shape=ellipse];
+	11 [label="11:RULE 2 (remote exploit of a server program):0",shape=ellipse];
+	12 [label="12:netAccess(mail_srv,anyProtocol,anyPort):0",shape=diamond];
+	13 [label="13:RULE 6 (direct network access):0",shape=ellipse];
+	14 [label="14:hacl(internet,mail_srv,anyProtocol,anyPort):1",shape=box];
+	15 [label="15:attackerLocated(internet):1",shape=box];
+	16 [label="16:networkServiceInfo(mail_srv,email_client,anyProtocol,anyPort,user):1",shape=box];
+	17 [label="17:vulExists(mail_srv,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation):1",shape=box];
+	3 -> 	2;
+	4 -> 	7;
+	7 -> 	6;
+	6 -> 	5;
+	8 -> 	5;
+	4 -> 	10;
+	8 -> 	10;
+	10 -> 	9;
+	9 -> 	5;
+	5 -> 	4;
+	14 -> 	13;
+	15 -> 	13;
+	13 -> 	12;
+	12 -> 	11;
+	16 -> 	11;
+	17 -> 	11;
+	11 -> 	4;
+	4 -> 	2;
+	2 -> 	1;
+}

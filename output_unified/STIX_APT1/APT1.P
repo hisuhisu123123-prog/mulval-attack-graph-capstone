@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(srv, root)).
+hacl(internet, srv, anyProtocol, anyPort).
+networkServiceInfo(srv, initial_compromise, anyProtocol, anyPort, user).
+vulExists(srv, 'MITRE-attack-pattern--3098c57b-d623-4c11-92f4-5905da66658b', initial_compromise).
+vulProperty('MITRE-attack-pattern--3098c57b-d623-4c11-92f4-5905da66658b', remoteExploit, privEscalation).
+localServiceInfo(srv, local_os, root).
+vulExists(srv, 'MITRE-SW-MANITSME', local_os).
+vulProperty('MITRE-SW-MANITSME', localExploit, privEscalation).
+dataLocated(srv, 'stored_data').

@@ -1,0 +1,14 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+
+hacl(internet, dmz_web, anyProtocol, anyPort).
+networkServiceInfo(dmz_web, exploit_public_facing_application, anyProtocol, anyPort, root).
+vulExists(dmz_web, 'CVE-2021-35464', exploit_public_facing_application).
+vulProperty('CVE-2021-35464', remoteExploit, privEscalation).
+
+hacl(dmz_web, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, cloud_services, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T1021.007', cloud_services).
+vulProperty('MITRE-T1021.007', remoteExploit, privEscalation).
+
+dataLocated(net_gateway, 'stored_data').

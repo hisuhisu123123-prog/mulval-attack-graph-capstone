@@ -1,0 +1,21 @@
+1,"accessFile(kiosk,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(kiosk,user,read,stored_data)","LEAF",1
+2,3,-1
+4,"execCode(kiosk,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(kiosk,anyProtocol,anyPort)","OR",0
+7,"RULE 6 (direct network access)","AND",0
+8,"hacl(internet,kiosk,anyProtocol,anyPort)","LEAF",1
+7,8,-1
+9,"attackerLocated(internet)","LEAF",1
+7,9,-1
+6,7,-1
+5,6,-1
+10,"networkServiceInfo(kiosk,other,anyProtocol,anyPort,user)","LEAF",1
+5,10,-1
+11,"vulExists(kiosk,'VCDB-IN-INFILTRATE',other,remoteExploit,privEscalation)","LEAF",1
+5,11,-1
+4,5,-1
+2,4,-1
+1,2,-1

@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, tcp, 443).
+networkServiceInfo(net_gateway, dynamic_data_exchange, tcp, 443, user).
+vulExists(net_gateway, 'MITRE-T1559.002', dynamic_data_exchange).
+vulProperty('MITRE-T1559.002', remoteExploit, privEscalation).
+localServiceInfo(net_gateway, local_os, root).
+vulExists(net_gateway, 'MITRE-T1106', local_os).
+vulProperty('MITRE-T1106', localExploit, privEscalation).
+dataLocated(net_gateway, 'stored_data').

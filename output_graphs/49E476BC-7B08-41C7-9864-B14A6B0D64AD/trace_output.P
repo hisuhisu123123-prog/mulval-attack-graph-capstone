@@ -1,0 +1,107 @@
+primitive(inCompetent,1).
+primitive(competent,1).
+primitive(clientProgram,2).
+primitive(vulExists,3).
+primitive(vulProperty,3).
+primitive(hacl,4).
+primitive(attackerLocated,1).
+primitive(hasAccount,3).
+primitive(networkServiceInfo,5).
+primitive(setuidProgramInfo,3).
+primitive(nfsExportInfo,4).
+primitive(nfsMounted,5).
+primitive(localFileProtection,4).
+primitive(dependsOn,3).
+primitive(installed,2).
+primitive(bugHyp,4).
+primitive(vulExists,5).
+primitive(canAccessFile,4).
+primitive(isWebServer,1).
+derived(execCode,2).
+derived(netAccess,3).
+derived(canAccessHost,1).
+derived(accessFile,3).
+derived(accessMaliciousInput,3).
+derived(principalCompromised,1).
+derived(dos,1).
+derived(logInService,3).
+meta(cvss,2).
+meta(attackGoal,1).
+meta(advances,2).
+
+attack(execCode(other,root)).
+
+possible_duplicate_trace_step(because(6,rule_desc('direct network access',1.0),netAccess(other,anyProtocol,anyPort),[hacl(internet,other,anyProtocol,anyPort),attackerLocated(internet)])).
+
+possible_duplicate_trace_step(because(2,rule_desc('remote exploit of a server program',1.0),execCode(other,user),[netAccess(other,anyProtocol,anyPort),networkServiceInfo(other,email_client,anyProtocol,anyPort,user),vulExists(other,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation)])).
+
+possible_duplicate_trace_step(because(2,rule_desc('remote exploit of a server program',1.0),execCode(other,user),[netAccess(other,anyProtocol,anyPort),networkServiceInfo(other,email_client,anyProtocol,anyPort,user),vulExists(other,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation)])).
+
+possible_duplicate_trace_step(because(10,rule_desc('execCode implies file access',1.0),accessFile(other,write,stored_data),[canAccessFile(other,user,write,stored_data),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(4,rule_desc('Trojan horse installation',0.80000000000000004),execCode(other,root),[accessFile(other,write,stored_data)])).
+
+possible_duplicate_trace_step(because(11,rule_desc('password sniffing',0.80000000000000004),principalCompromised(victim_user),[execCode(other,root),hasAccount(victim_user,other,user)])).
+
+possible_duplicate_trace_step(because(4,rule_desc('Trojan horse installation',0.80000000000000004),execCode(other,root),[accessFile(other,write,stored_data)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(10,rule_desc('execCode implies file access',1.0),accessFile(other,write,stored_data),[canAccessFile(other,user,write,stored_data),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(2,rule_desc('remote exploit of a server program',1.0),execCode(other,user),[netAccess(other,anyProtocol,anyPort),networkServiceInfo(other,email_client,anyProtocol,anyPort,user),vulExists(other,'VCDB-SOC-PHISHING',email_client,remoteExploit,privEscalation)])).
+
+possible_duplicate_trace_step(because(8,rule_desc('Access a host through executing code on the machine',1.0),canAccessHost(other),[execCode(other,user)])).
+
+possible_duplicate_trace_step(because(8,rule_desc('Access a host through executing code on the machine',1.0),canAccessHost(other),[execCode(other,root)])).
+
+possible_duplicate_trace_step(because(8,rule_desc('Access a host through executing code on the machine',1.0),canAccessHost(other),[execCode(other,root)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+
+possible_duplicate_trace_step(because(11,rule_desc('password sniffing',0.80000000000000004),principalCompromised(victim_user),[execCode(other,root),hasAccount(victim_user,other,user)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+
+possible_duplicate_trace_step(because(10,rule_desc('execCode implies file access',1.0),accessFile(other,write,stored_data),[canAccessFile(other,user,write,stored_data),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(4,rule_desc('Trojan horse installation',0.80000000000000004),execCode(other,root),[accessFile(other,write,stored_data)])).
+
+possible_duplicate_trace_step(because(10,rule_desc('execCode implies file access',1.0),accessFile(other,write,stored_data),[canAccessFile(other,user,write,stored_data),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,root)])).
+
+possible_duplicate_trace_step(because(12,rule_desc('password sniffing',0.80000000000000004),principalCompromised(victim_user),[execCode(other,user),hasAccount(victim_user,other,user)])).
+
+possible_duplicate_trace_step(because(12,rule_desc('password sniffing',0.80000000000000004),principalCompromised(victim_user),[execCode(other,user),hasAccount(victim_user,other,user)])).
+
+possible_duplicate_trace_step(because(8,rule_desc('Access a host through executing code on the machine',1.0),canAccessHost(other),[execCode(other,user)])).
+
+possible_duplicate_trace_step(because(1,rule_desc('local exploit',1.0),execCode(other,root),[vulExists(other,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation),execCode(other,user)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+
+possible_duplicate_trace_step(because(0,rule_desc('When a principal is compromised any machine he has an account on will also be compromised',0.5),execCode(other,user),[canAccessHost(other),hasAccount(victim_user,other,user),principalCompromised(victim_user)])).
+

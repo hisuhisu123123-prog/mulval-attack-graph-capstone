@@ -1,0 +1,32 @@
+[xsb_configuration loaded]
+[sysinitrc loaded]
+[xsbbrat loaded]
+
+XSB Version 5.1.0 (Green Tea) of October 3, 2026
+[x86_64-pc-linux-gnu 64 bits; mode: optimal; engine: slg-wam; scheduling: local]
+[Build date: 2026-10-07]
+
+| ?- [Compiling ./run]
+[run compiled, cpu time used: 0.005 seconds]
+[run loaded]
+[libmulval loaded]
+[translate loaded]
+[attack_trace loaded]
+[auxiliary loaded]
+[./running_rules.P dynamically loaded, cpu time used: 0.005 seconds]
+[./8A8D4ED0-67F6-4C3E-99DA-34AFB58F70D8.P dynamically loaded, cpu time used: 0.001 seconds]
+[/home/hisu/다운로드/mulval/src/analyzer/advances_notrim.P dynamically loaded, cpu time used: 0.000 seconds]
+@@@@@@@@@@@@@@Done transforming in mode dynamic_decl
+
+[./dynamic_decl.gen dynamically loaded, cpu time used: 0.001 seconds]
+@@@@@@@@@@@@@@Done transforming in mode completeTrace2
+
+@@@@@@@@@@@@@@Done transforming in mode completeTrace2
+
+@@@@@@@@@@@@@@Done transforming in mode stripExplanation
+
+Running attack simulation...
+
+yes
+| ?- 
+End XSB (cputime 0.02 secs, elapsetime 0.03 secs)

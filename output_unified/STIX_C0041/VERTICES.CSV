@@ -1,0 +1,12 @@
+1,"execCode(net_gateway,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(net_gateway,'MITRE-T1505.003',local_os,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(net_gateway,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(net_gateway,tcp,443)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,net_gateway,tcp,443)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(net_gateway,exploit_public_facing_application,tcp,443,user)","LEAF",1
+12,"vulExists(net_gateway,'MITRE-T1190',exploit_public_facing_application,remoteExploit,privEscalation)","LEAF",1

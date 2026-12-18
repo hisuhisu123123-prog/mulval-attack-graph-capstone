@@ -1,0 +1,656 @@
+%!PS-Adobe-3.0
+%%Creator: graphviz version 14.1.2 (0)
+%%Title: G
+%%Pages: (atend)
+%%BoundingBox: (atend)
+%%EndComments
+save
+%%BeginProlog
+/DotDict 200 dict def
+DotDict begin
+
+/setupLatin1 {
+mark
+/EncodingVector 256 array def
+ EncodingVector 0
+
+ISOLatin1Encoding 0 255 getinterval putinterval
+EncodingVector 45 /hyphen put
+
+% Set up ISO Latin 1 character encoding
+/starnetISO {
+        dup dup findfont dup length dict begin
+        { 1 index /FID ne { def }{ pop pop } ifelse
+        } forall
+        /Encoding EncodingVector def
+        currentdict end definefont
+} def
+/Times-Roman starnetISO def
+/Times-Italic starnetISO def
+/Times-Bold starnetISO def
+/Times-BoldItalic starnetISO def
+/Helvetica starnetISO def
+/Helvetica-Oblique starnetISO def
+/Helvetica-Bold starnetISO def
+/Helvetica-BoldOblique starnetISO def
+/Courier starnetISO def
+/Courier-Oblique starnetISO def
+/Courier-Bold starnetISO def
+/Courier-BoldOblique starnetISO def
+cleartomark
+} bind def
+
+%%BeginResource: procset graphviz 0 0
+/coord-font-family /Times-Roman def
+/default-font-family /Times-Roman def
+/coordfont coord-font-family findfont 8 scalefont def
+
+/InvScaleFactor 1.0 def
+/set_scale {
+       dup 1 exch div /InvScaleFactor exch def
+       scale
+} bind def
+
+% styles
+/solid { [] 0 setdash } bind def
+/dashed { [9 InvScaleFactor mul dup ] 0 setdash } bind def
+/dotted { [1 InvScaleFactor mul 6 InvScaleFactor mul] 0 setdash } bind def
+/invis {/fill {newpath} def /stroke {newpath} def /show {pop newpath} def} bind def
+/bold { 2 setlinewidth } bind def
+/filled { } bind def
+/unfilled { } bind def
+/rounded { } bind def
+/diagonals { } bind def
+/tapered { } bind def
+
+% hooks for setting color 
+/nodecolor { sethsbcolor } bind def
+/edgecolor { sethsbcolor } bind def
+/graphcolor { sethsbcolor } bind def
+/nopcolor {pop pop pop} bind def
+
+/beginpage {	% i j npages
+	/npages exch def
+	/j exch def
+	/i exch def
+	/str 10 string def
+	npages 1 gt {
+		gsave
+			coordfont setfont
+			0 0 moveto
+			(\() show i str cvs show (,) show j str cvs show (\)) show
+		grestore
+	} if
+} bind def
+
+/set_font {
+	findfont exch
+	scalefont setfont
+} def
+
+% draw text fitted to its expected width
+/alignedtext {			% width text
+	/text exch def
+	/width exch def
+	gsave
+		width 0 gt {
+			[] 0 setdash
+			text stringwidth pop width exch sub text length div 0 text ashow
+		} if
+	grestore
+} def
+
+/boxprim {				% xcorner ycorner xsize ysize
+		4 2 roll
+		moveto
+		2 copy
+		exch 0 rlineto
+		0 exch rlineto
+		pop neg 0 rlineto
+		closepath
+} bind def
+
+/ellipse_path {
+	/ry exch def
+	/rx exch def
+	/y exch def
+	/x exch def
+	matrix currentmatrix
+	newpath
+	x y translate
+	rx ry scale
+	0 0 1 0 360 arc
+	setmatrix
+} bind def
+
+/endpage { showpage } bind def
+/showpage { } def
+
+/layercolorseq
+	[	% layer color sequence - darkest to lightest
+		[0 0 0]
+		[.2 .8 .8]
+		[.4 .8 .8]
+		[.6 .8 .8]
+		[.8 .8 .8]
+	]
+def
+
+/layerlen layercolorseq length def
+
+/setlayer {/maxlayer exch def /curlayer exch def
+	layercolorseq curlayer 1 sub layerlen mod get
+	aload pop sethsbcolor
+	/nodecolor {nopcolor} def
+	/edgecolor {nopcolor} def
+	/graphcolor {nopcolor} def
+} bind def
+
+/onlayer { curlayer ne {invis} if } def
+
+/onlayers {
+	/myupper exch def
+	/mylower exch def
+	curlayer mylower lt
+	curlayer myupper gt
+	or
+	{invis} if
+} def
+
+/curlayer 0 def
+
+%%EndResource
+%%EndProlog
+%%BeginSetup
+14 default-font-family set_font
+% /arrowlength 10 def
+% /arrowwidth 5 def
+
+% make sure pdfmark is harmless for PS-interpreters other than Distiller
+/pdfmark where {pop} {userdict /pdfmark /cleartomark load put} ifelse
+% make '<<' and '>>' safe on PS Level 1 devices
+/languagelevel where {pop languagelevel}{1} ifelse
+2 lt {
+    userdict (<<) cvn ([) cvn load put
+    userdict (>>) cvn ([) cvn load put
+} if
+
+%%EndSetup
+setupLatin1
+%%Page: 1 1
+%%PageBoundingBox: 36 36 2368 656
+%%PageOrientation: Portrait
+0 0 1 beginpage
+gsave
+36 36 2332 620 boxprim clip newpath
+1 1 set_scale 0 rotate 40 40 translate
+% 1
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1454.625 36 moveto
+1213.311 18 lineto
+1454.625 0 lineto
+1695.939 18 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1341 13.325 moveto 227.25 (1:execCode\(net_gateway,root\):0) alignedtext
+grestore
+% 2
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+1454.625 90 255.865 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1280.25 85.325 moveto 348.75 (2:RULE 2 \(remote exploit of a server program\):0) alignedtext
+grestore
+% 2->1
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1454.625 71.697 moveto
+1454.625 64.407 1454.625 55.726 1454.625 47.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 1458.125 47.618 moveto
+1454.625 37.618 lineto
+1451.125 47.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1458.125 47.618 moveto
+1454.625 37.618 lineto
+1451.125 47.618 lineto
+closepath stroke
+grestore
+% 3
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 827.625 180 moveto
+468.754 162 lineto
+827.625 144 lineto
+1186.496 162 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+654.75 157.325 moveto 345.75 (3:netAccess\(net_gateway,anyProtocol,anyPort\):0) alignedtext
+grestore
+% 3->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 935.767 148.927 moveto
+1039.425 137.354 1196.566 119.81 1310.751 107.062 curveto
+stroke
+0 0 0 edgecolor
+newpath 1310.958 110.561 moveto
+1320.507 105.973 lineto
+1310.181 103.604 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1310.958 110.561 moveto
+1320.507 105.973 lineto
+1310.181 103.604 lineto
+closepath stroke
+grestore
+% 4
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+827.625 234 163.269 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+719.25 229.325 moveto 216.75 (4:RULE 5 \(multi-hop access\):0) alignedtext
+grestore
+% 4->3
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 827.625 215.697 moveto
+827.625 208.407 827.625 199.726 827.625 191.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 831.125 191.618 moveto
+827.625 181.618 lineto
+824.125 191.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 831.125 191.618 moveto
+827.625 181.618 lineto
+824.125 191.618 lineto
+closepath stroke
+grestore
+% 5
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 806.75 324 moveto
+416.5 324 lineto
+416.5 288 lineto
+806.75 288 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+424.5 301.325 moveto 374.25 (5:hacl\(dmz_web,net_gateway,anyProtocol,anyPort\):1) alignedtext
+grestore
+% 5->4
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 665.574 287.517 moveto
+695.977 277.664 734.081 265.315 765.7 255.068 curveto
+stroke
+0 0 0 edgecolor
+newpath 766.716 258.418 moveto
+775.15 252.006 lineto
+764.558 251.759 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 766.716 258.418 moveto
+775.15 252.006 lineto
+764.558 251.759 lineto
+closepath stroke
+grestore
+% 6
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1044.625 324 moveto
+824.888 306 lineto
+1044.625 288 lineto
+1264.362 306 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+941.875 301.325 moveto 205.5 (6:execCode\(dmz_web,root\):0) alignedtext
+grestore
+% 6->4
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1001.493 291.087 moveto
+969.457 280.752 925.3 266.508 889.503 254.961 curveto
+stroke
+0 0 0 edgecolor
+newpath 890.717 251.675 moveto
+880.126 251.936 lineto
+888.568 258.337 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 890.717 251.675 moveto
+880.126 251.936 lineto
+888.568 258.337 lineto
+closepath stroke
+grestore
+% 7
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+1044.625 378 255.865 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+870.25 373.325 moveto 348.75 (7:RULE 2 \(remote exploit of a server program\):0) alignedtext
+grestore
+% 7->6
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1044.625 359.697 moveto
+1044.625 352.407 1044.625 343.726 1044.625 335.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 1048.125 335.618 moveto
+1044.625 325.618 lineto
+1041.125 335.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1048.125 335.618 moveto
+1044.625 325.618 lineto
+1041.125 335.618 lineto
+closepath stroke
+grestore
+% 8
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 344.625 468 moveto
+7.331 450 lineto
+344.625 432 lineto
+681.919 450 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+182.625 445.325 moveto 324 (8:netAccess\(dmz_web,anyProtocol,anyPort\):0) alignedtext
+grestore
+% 8->7
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 458.65 437.597 moveto
+576.098 425.853 759.905 407.472 890.308 394.432 curveto
+stroke
+0 0 0 edgecolor
+newpath 890.463 397.934 moveto
+900.065 393.456 lineto
+889.767 390.968 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 890.463 397.934 moveto
+900.065 393.456 lineto
+889.767 390.968 lineto
+closepath stroke
+grestore
+% 9
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+344.625 522 189.049 18 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+217.875 517.325 moveto 253.5 (9:RULE 6 \(direct network access\):0) alignedtext
+grestore
+% 9->8
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 344.625 503.697 moveto
+344.625 496.407 344.625 487.726 344.625 479.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 348.125 479.618 moveto
+344.625 469.618 lineto
+341.125 479.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 348.125 479.618 moveto
+344.625 469.618 lineto
+341.125 479.618 lineto
+closepath stroke
+grestore
+% 10
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 369.25 612 moveto
+0 612 lineto
+0 576 lineto
+369.25 576 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+8 589.325 moveto 353.25 (10:hacl\(internet,dmz_web,anyProtocol,anyPort\):1) alignedtext
+grestore
+% 10->9
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 224.587 575.517 moveto
+246.002 566.148 272.573 554.523 295.269 544.593 curveto
+stroke
+0 0 0 edgecolor
+newpath 296.579 547.841 moveto
+304.338 540.626 lineto
+293.773 541.427 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 296.579 547.841 moveto
+304.338 540.626 lineto
+293.773 541.427 lineto
+closepath stroke
+grestore
+% 11
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 623.5 612 moveto
+387.75 612 lineto
+387.75 576 lineto
+623.5 576 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+395.75 589.325 moveto 219.75 (11:attackerLocated\(internet\):1) alignedtext
+grestore
+% 11->9
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 465.413 575.517 moveto
+443.865 566.148 417.127 554.523 394.29 544.593 curveto
+stroke
+0 0 0 edgecolor
+newpath 395.723 541.4 moveto
+385.157 540.623 lineto
+392.932 547.82 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 395.723 541.4 moveto
+385.157 540.623 lineto
+392.932 547.82 lineto
+closepath stroke
+grestore
+% 12
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1389.75 468 moveto
+699.5 468 lineto
+699.5 432 lineto
+1389.75 432 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+707.5 445.325 moveto 674.25 (12:networkServiceInfo\(dmz_web,exploit_public_facing_application,anyProtocol,anyPort,root\):1) alignedtext
+grestore
+% 12->7
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1044.625 431.697 moveto
+1044.625 424.407 1044.625 415.726 1044.625 407.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 1048.125 407.618 moveto
+1044.625 397.618 lineto
+1041.125 407.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1048.125 407.618 moveto
+1044.625 397.618 lineto
+1041.125 407.618 lineto
+closepath stroke
+grestore
+% 13
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 2187.75 468 moveto
+1407.5 468 lineto
+1407.5 432 lineto
+2187.75 432 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1415.5 445.325 moveto 764.25 (13:vulExists\(dmz_web,'CVE-2023-46805',exploit_public_facing_application,remoteExploit,privEscalation\):1) alignedtext
+grestore
+% 13->7
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1609.554 431.517 moveto
+1485.486 419.983 1324.637 405.03 1206.32 394.031 curveto
+stroke
+0 0 0 edgecolor
+newpath 1206.794 390.56 moveto
+1196.513 393.12 lineto
+1206.146 397.53 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1206.794 390.56 moveto
+1196.513 393.12 lineto
+1206.146 397.53 lineto
+closepath stroke
+grestore
+% 14
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1705.25 180 moveto
+1204 180 lineto
+1204 144 lineto
+1705.25 144 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1212 157.325 moveto 485.25 (14:networkServiceInfo\(net_gateway,ssh,anyProtocol,anyPort,root\):1) alignedtext
+grestore
+% 14->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1454.625 143.697 moveto
+1454.625 136.407 1454.625 127.726 1454.625 119.536 curveto
+stroke
+0 0 0 edgecolor
+newpath 1458.125 119.618 moveto
+1454.625 109.618 lineto
+1451.125 119.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1458.125 119.618 moveto
+1454.625 109.618 lineto
+1451.125 119.618 lineto
+closepath stroke
+grestore
+% 15
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 2324.125 180 moveto
+1723.125 180 lineto
+1723.125 144 lineto
+2324.125 144 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+1731.125 157.325 moveto 585 (15:vulExists\(net_gateway,'MITRE-T1021.004',ssh,remoteExploit,privEscalation\):1) alignedtext
+grestore
+% 15->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 1881.51 143.517 moveto
+1792.11 132.518 1677.436 118.411 1589.458 107.588 curveto
+stroke
+0 0 0 edgecolor
+newpath 1589.902 104.116 moveto
+1579.549 106.369 lineto
+1589.047 111.063 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 1589.902 104.116 moveto
+1579.549 106.369 lineto
+1589.047 111.063 lineto
+closepath stroke
+grestore
+endpage
+showpage
+grestore
+%%PageTrailer
+%%EndPage: 1
+%%Trailer
+%%Pages: 1
+%%BoundingBox: 36 36 2368 656
+end
+restore
+%%EOF

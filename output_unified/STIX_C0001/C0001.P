@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, tcp, 443).
+networkServiceInfo(net_gateway, spearphishing_attachment, tcp, 443, user).
+vulExists(net_gateway, 'MITRE-T1566.001', spearphishing_attachment).
+vulProperty('MITRE-T1566.001', remoteExploit, privEscalation).
+localServiceInfo(net_gateway, local_os, root).
+vulExists(net_gateway, 'MITRE-T1053.005', local_os).
+vulProperty('MITRE-T1053.005', localExploit, privEscalation).
+dataLocated(net_gateway, 'exfiltrated_data').

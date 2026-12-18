@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(web_app, root)).
+hacl(internet, web_app, tcp, 80).
+networkServiceInfo(web_app, web_application, tcp, 80, user).
+vulExists(web_app, 'VCDB-IN-INFILTRATE', web_application).
+vulProperty('VCDB-IN-INFILTRATE', remoteExploit, privEscalation).
+localServiceInfo(web_app, local_os, root).
+vulExists(web_app, 'VCDB-MAL-CAPTURE_APP_DATA', local_os).
+vulProperty('VCDB-MAL-CAPTURE_APP_DATA', localExploit, privEscalation).
+dataLocated(web_app, 'stored_data').

@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, data_transfer_size_limits, anyProtocol, anyPort, user).
+vulExists(net_gateway, 'MITRE-T1030', data_transfer_size_limits).
+vulProperty('MITRE-T1030', remoteExploit, privEscalation).
+localServiceInfo(net_gateway, local_os, root).
+vulExists(net_gateway, 'MITRE-SW-NET', local_os).
+vulProperty('MITRE-SW-NET', localExploit, privEscalation).
+dataLocated(net_gateway, 'exfiltrated_data').

@@ -1,0 +1,24 @@
+1,"execCode(user_pc,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(user_pc,'VCDB-MAL-SPYWARE_KEYLOGGER',local_system,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(user_pc,user)","OR",0
+6,"RULE 0 (When a principal is compromised any machine he has an account on will also be compromised)","AND",0
+7,"canAccessHost(user_pc)","OR",0
+8,"RULE 8 (Access a host through executing code on the machine)","AND",0
+9,"RULE 8 (Access a host through executing code on the machine)","AND",0
+10,"hasAccount(victim_user,user_pc,user)","LEAF",1
+11,"principalCompromised(victim_user)","OR",0
+12,"RULE 11 (password sniffing)","AND",0
+13,"RULE 12 (password sniffing)","AND",0
+14,"RULE 2 (remote exploit of a server program)","AND",0
+15,"netAccess(user_pc,anyProtocol,anyPort)","OR",0
+16,"RULE 6 (direct network access)","AND",0
+17,"hacl(internet,user_pc,anyProtocol,anyPort)","LEAF",1
+18,"attackerLocated(internet)","LEAF",1
+19,"networkServiceInfo(user_pc,local_service,anyProtocol,anyPort,user)","LEAF",1
+20,"vulExists(user_pc,'VCDB-MISUSE-ABUSE',local_service,remoteExploit,privEscalation)","LEAF",1
+21,"RULE 4 (Trojan horse installation)","AND",0
+22,"accessFile(user_pc,write,processed_data)","OR",0
+23,"RULE 10 (execCode implies file access)","AND",0
+24,"canAccessFile(user_pc,user,write,processed_data)","LEAF",1

@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(db_srv, root)).
+hacl(internet, db_srv, anyProtocol, anyPort).
+networkServiceInfo(db_srv, unknown_svc, anyProtocol, anyPort, user).
+vulExists(db_srv, 'VCDB-IN-INFILTRATE', unknown_svc).
+vulProperty('VCDB-IN-INFILTRATE', remoteExploit, privEscalation).
+localServiceInfo(db_srv, local_os, root).
+vulExists(db_srv, 'VCDB-MAL-RANSOMWARE', local_os).
+vulProperty('VCDB-MAL-RANSOMWARE', localExploit, privEscalation).
+dataLocated(db_srv, 'stored_data').

@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, email_accounts, anyProtocol, anyPort, user).
+vulExists(net_gateway, 'MITRE-T1585.002', email_accounts).
+vulProperty('MITRE-T1585.002', remoteExploit, privEscalation).
+localServiceInfo(net_gateway, local_os, root).
+vulExists(net_gateway, 'MITRE-T1106', local_os).
+vulProperty('MITRE-T1106', localExploit, privEscalation).
+dataLocated(net_gateway, 'exfiltrated_data').

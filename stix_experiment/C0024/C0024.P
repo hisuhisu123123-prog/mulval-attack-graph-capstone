@@ -1,0 +1,14 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+
+hacl(internet, dmz_web, anyProtocol, anyPort).
+networkServiceInfo(dmz_web, cloud_accounts, anyProtocol, anyPort, root).
+vulExists(dmz_web, 'MITRE-T1078.004', cloud_accounts).
+vulProperty('MITRE-T1078.004', remoteExploit, privEscalation).
+
+hacl(dmz_web, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, use_alternate_authentication_material, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T1550', use_alternate_authentication_material).
+vulProperty('MITRE-T1550', remoteExploit, privEscalation).
+
+dataLocated(net_gateway, 'exfiltrated_data').

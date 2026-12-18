@@ -1,0 +1,7 @@
+attackerLocated(user_pc).
+attackGoal(execCode(user_pc, root)).
+hacl(user_pc, user_pc, anyProtocol, anyPort).
+networkServiceInfo(user_pc, unknown_svc, anyProtocol, anyPort, root).
+vulExists(user_pc, 'VCDB-INITIAL-ACCESS', unknown_svc).
+vulProperty('VCDB-INITIAL-ACCESS', remoteExploit, privEscalation).
+dataLocated(user_pc, 'stored_data').

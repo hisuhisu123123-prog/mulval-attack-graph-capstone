@@ -1,0 +1,15 @@
+1,"execCode(mail_srv,root)","OR",0
+2,"RULE 2 (remote exploit of a server program)","AND",0
+3,"netAccess(mail_srv,tcp,25)","OR",0
+4,"RULE 6 (direct network access)","AND",0
+5,"hacl(internet,mail_srv,tcp,25)","LEAF",1
+4,5,-1
+6,"attackerLocated(internet)","LEAF",1
+4,6,-1
+3,4,-1
+2,3,-1
+7,"networkServiceInfo(mail_srv,unknown_svc,tcp,25,root)","LEAF",1
+2,7,-1
+8,"vulExists(mail_srv,'VCDB-HACK-USE_OF_STOLEN_CREDS',unknown_svc,remoteExploit,privEscalation)","LEAF",1
+2,8,-1
+1,2,-1

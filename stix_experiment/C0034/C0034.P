@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(win_host, root)).
+hacl(internet, win_host, anyProtocol, anyPort).
+networkServiceInfo(win_host, visual_basic, anyProtocol, anyPort, user).
+vulExists(win_host, 'MITRE-T1701.004', visual_basic).
+vulProperty('MITRE-T1701.004', remoteExploit, privEscalation).
+localServiceInfo(win_host, local_os, root).
+vulExists(win_host, 'MITRE-T1701.002', local_os).
+vulProperty('MITRE-T1701.002', localExploit, privEscalation).
+dataLocated(win_host, 'stored_data').

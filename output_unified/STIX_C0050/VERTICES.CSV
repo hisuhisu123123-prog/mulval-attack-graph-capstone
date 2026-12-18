@@ -1,0 +1,12 @@
+1,"execCode(cloud_srv,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(cloud_srv,'MITRE-SW-J_MAGIC',local_os,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(cloud_srv,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(cloud_srv,tcp,443)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,cloud_srv,tcp,443)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(cloud_srv,virtual_private_server,tcp,443,user)","LEAF",1
+12,"vulExists(cloud_srv,'MITRE-T1583.003',virtual_private_server,remoteExploit,privEscalation)","LEAF",1

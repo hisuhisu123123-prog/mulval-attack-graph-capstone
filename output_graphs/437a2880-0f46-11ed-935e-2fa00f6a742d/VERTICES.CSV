@@ -1,0 +1,16 @@
+1,"execCode(user_pc,root)","OR",0
+2,"RULE 1 (local exploit)","AND",0
+3,"vulExists(user_pc,'VCDB-MAL-RANSOMWARE',local_system,localExploit,privEscalation)","LEAF",1
+4,"RULE 1 (local exploit)","AND",0
+5,"execCode(user_pc,user)","OR",0
+6,"RULE 2 (remote exploit of a server program)","AND",0
+7,"netAccess(user_pc,anyProtocol,anyPort)","OR",0
+8,"RULE 6 (direct network access)","AND",0
+9,"hacl(internet,user_pc,anyProtocol,anyPort)","LEAF",1
+10,"attackerLocated(internet)","LEAF",1
+11,"networkServiceInfo(user_pc,backdoor,anyProtocol,anyPort,user)","LEAF",1
+12,"vulExists(user_pc,'VCDB-HACK-BACKDOOR',backdoor,remoteExploit,privEscalation)","LEAF",1
+13,"RULE 4 (Trojan horse installation)","AND",0
+14,"accessFile(user_pc,write,stored_data)","OR",0
+15,"RULE 10 (execCode implies file access)","AND",0
+16,"canAccessFile(user_pc,user,write,stored_data)","LEAF",1

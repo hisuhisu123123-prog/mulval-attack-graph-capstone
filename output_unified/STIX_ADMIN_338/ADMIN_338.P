@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(srv, root)).
+hacl(internet, srv, anyProtocol, anyPort).
+networkServiceInfo(srv, spear_phishing_attack_pattern_used_by_admin_338, anyProtocol, anyPort, user).
+vulExists(srv, 'MITRE-attack-pattern--19da6e1c-69a8-4c2f-886d-d620d09d3b5a', spear_phishing_attack_pattern_used_by_admin_338).
+vulProperty('MITRE-attack-pattern--19da6e1c-69a8-4c2f-886d-d620d09d3b5a', remoteExploit, privEscalation).
+localServiceInfo(srv, local_os, root).
+vulExists(srv, 'MITRE-SW-PIVY_VARIANT_808E21D6EFA2884811FBD0ADF67FDA78', local_os).
+vulProperty('MITRE-SW-PIVY_VARIANT_808E21D6EFA2884811FBD0ADF67FDA78', localExploit, privEscalation).
+dataLocated(srv, 'stored_data').

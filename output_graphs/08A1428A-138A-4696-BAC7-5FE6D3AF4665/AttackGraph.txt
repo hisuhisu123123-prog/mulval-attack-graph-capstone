@@ -1,0 +1,19 @@
+1,"accessFile(web_app,read,transmitted_unencrypted_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(web_app,user,read,transmitted_unencrypted_data)","LEAF",1
+2,3,-1
+4,"execCode(web_app,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(web_app,anyProtocol,anyPort)","OR",0
+7,"RULE 7 (direct on-host access)","AND",0
+8,"attackerLocated(web_app)","LEAF",1
+7,8,-1
+6,7,-1
+5,6,-1
+9,"networkServiceInfo(web_app,physical_access,anyProtocol,anyPort,user)","LEAF",1
+5,9,-1
+10,"vulExists(web_app,'VCDB-HACK-USE_OF_STOLEN_CREDS',physical_access,remoteExploit,privEscalation)","LEAF",1
+5,10,-1
+4,5,-1
+2,4,-1
+1,2,-1

@@ -1,0 +1,7 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, exploit_public_facing_application, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'CVE-2022-27518', exploit_public_facing_application).
+vulProperty('CVE-2022-27518', remoteExploit, privEscalation).
+dataLocated(net_gateway, 'stored_data').

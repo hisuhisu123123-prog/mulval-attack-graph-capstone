@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(cloud_srv, root)).
+hacl(internet, cloud_srv, tcp, 443).
+networkServiceInfo(cloud_srv, virtual_private_server, tcp, 443, user).
+vulExists(cloud_srv, 'MITRE-T1583.003', virtual_private_server).
+vulProperty('MITRE-T1583.003', remoteExploit, privEscalation).
+localServiceInfo(cloud_srv, local_os, root).
+vulExists(cloud_srv, 'MITRE-SW-J_MAGIC', local_os).
+vulProperty('MITRE-SW-J_MAGIC', localExploit, privEscalation).
+dataLocated(cloud_srv, 'stored_data').

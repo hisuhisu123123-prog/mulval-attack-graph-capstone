@@ -1,0 +1,10 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, exploit_public_facing_application, anyProtocol, anyPort, user).
+vulExists(net_gateway, 'CVE-2021-44207', exploit_public_facing_application).
+vulProperty('CVE-2021-44207', remoteExploit, privEscalation).
+localServiceInfo(net_gateway, local_os, root).
+vulExists(net_gateway, 'MITRE-T1053.005', local_os).
+vulProperty('MITRE-T1053.005', localExploit, privEscalation).
+dataLocated(net_gateway, 'exfiltrated_data').

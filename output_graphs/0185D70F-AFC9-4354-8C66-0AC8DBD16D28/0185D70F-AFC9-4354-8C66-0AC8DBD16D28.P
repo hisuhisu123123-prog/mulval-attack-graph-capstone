@@ -1,0 +1,14 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(payment_card).
+attackGoal(accessFile(payment_card, read, 'stored_data')).
+
+/* [블록 2 대체] 사회공학(피싱)/권한 오남용(Misuse) 실행 경로 */
+hasAccount(victim_user, payment_card, user).
+inCompetent(victim_user).
+vulExists(payment_card, 'VCDB-SOC-PHISHING', email_client).
+vulProperty('VCDB-SOC-PHISHING', remoteExploit, privEscalation).
+networkServiceInfo(payment_card, email_client, anyProtocol, anyPort, user).
+hacl(payment_card, payment_card, anyProtocol, anyPort).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(payment_card, user, read, 'stored_data').

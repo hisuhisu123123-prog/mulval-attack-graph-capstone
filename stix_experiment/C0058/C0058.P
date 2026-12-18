@@ -1,0 +1,14 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+
+hacl(internet, dmz_web, anyProtocol, anyPort).
+networkServiceInfo(dmz_web, exploit_public_facing_application, anyProtocol, anyPort, root).
+vulExists(dmz_web, 'CVE-2025-49706', exploit_public_facing_application).
+vulProperty('CVE-2025-49706', remoteExploit, privEscalation).
+
+hacl(dmz_web, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, lateral_tool_transfer, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T1570', lateral_tool_transfer).
+vulProperty('MITRE-T1570', remoteExploit, privEscalation).
+
+dataLocated(net_gateway, 'exfiltrated_data').

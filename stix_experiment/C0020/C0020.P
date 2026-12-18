@@ -1,0 +1,7 @@
+attackerLocated(internet).
+attackGoal(execCode(net_gateway, root)).
+hacl(internet, net_gateway, anyProtocol, anyPort).
+networkServiceInfo(net_gateway, external_remote_services, anyProtocol, anyPort, root).
+vulExists(net_gateway, 'MITRE-T0822', external_remote_services).
+vulProperty('MITRE-T0822', remoteExploit, privEscalation).
+dataLocated(net_gateway, 'system_integrity_target').

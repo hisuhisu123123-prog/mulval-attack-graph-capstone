@@ -1,0 +1,7 @@
+attackerLocated(internet).
+attackGoal(execCode(mail_srv, root)).
+hacl(internet, mail_srv, tcp, 25).
+networkServiceInfo(mail_srv, unknown_svc, tcp, 25, root).
+vulExists(mail_srv, 'VCDB-HACK-USE_OF_STOLEN_CREDS', unknown_svc).
+vulProperty('VCDB-HACK-USE_OF_STOLEN_CREDS', remoteExploit, privEscalation).
+dataLocated(mail_srv, 'stored_data').

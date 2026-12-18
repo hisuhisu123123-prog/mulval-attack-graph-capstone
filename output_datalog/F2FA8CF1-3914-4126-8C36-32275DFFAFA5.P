@@ -1,0 +1,18 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(internet).
+attackGoal(execCode(pos_terminal, root)).
+
+/* [블록 2 대체] 사회공학(피싱)/권한 오남용(Misuse) 실행 경로 */
+hasAccount(victim_user, pos_terminal, user).
+hacl(internet, pos_terminal, anyProtocol, anyPort).
+networkServiceInfo(pos_terminal, local_service, anyProtocol, anyPort, user).
+vulExists(pos_terminal, 'VCDB-MISUSE-ABUSE', local_service).
+vulProperty('VCDB-MISUSE-ABUSE', remoteExploit, privEscalation).
+
+/* [블록 3] 내부 권한 상승 및 악성코드 실행 (RULE 1 연계) */
+vulExists(pos_terminal, 'VCDB-MAL-RAM_SCRAPER', local_system).
+vulProperty('VCDB-MAL-RAM_SCRAPER', localExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(pos_terminal, user, write, 'transmitted_unencrypted_data').
+canAccessFile(pos_terminal, root, read, 'transmitted_unencrypted_data').

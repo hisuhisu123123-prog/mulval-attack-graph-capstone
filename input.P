@@ -1,0 +1,7 @@
+attack_start('인터넷에 연결된 외부 네트워크').
+target_host('web-01.example.test').
+obtained_privilege('가상 웹 서버').
+final_goal('가상 테스트 데이터에 대한 접근 상태 확인').
+accessible_service('80').
+attack_condition('cve-2026-30000').
+attack_stage(1, '192.168.1.0').

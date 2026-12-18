@@ -1,0 +1,8 @@
+1,"execCode(web_app,root)","OR",0
+2,"RULE 2 (remote exploit of a server program)","AND",0
+3,"netAccess(web_app,tcp,80)","OR",0
+4,"RULE 6 (direct network access)","AND",0
+5,"hacl(internet,web_app,tcp,80)","LEAF",1
+6,"attackerLocated(internet)","LEAF",1
+7,"networkServiceInfo(web_app,partner,tcp,80,root)","LEAF",1
+8,"vulExists(web_app,'VCDB-HACK-USE_OF_STOLEN_CREDS',partner,remoteExploit,privEscalation)","LEAF",1

@@ -1,0 +1,15 @@
+1,"execCode(net_gateway,root)","OR",0
+2,"RULE 2 (remote exploit of a server program)","AND",0
+3,"netAccess(net_gateway,anyProtocol,anyPort)","OR",0
+4,"RULE 5 (multi-hop access)","AND",0
+5,"hacl(dmz_web,net_gateway,anyProtocol,anyPort)","LEAF",1
+6,"execCode(dmz_web,root)","OR",0
+7,"RULE 2 (remote exploit of a server program)","AND",0
+8,"netAccess(dmz_web,anyProtocol,anyPort)","OR",0
+9,"RULE 6 (direct network access)","AND",0
+10,"hacl(internet,dmz_web,anyProtocol,anyPort)","LEAF",1
+11,"attackerLocated(internet)","LEAF",1
+12,"networkServiceInfo(dmz_web,domain_accounts,anyProtocol,anyPort,root)","LEAF",1
+13,"vulExists(dmz_web,'MITRE-T1078.002',domain_accounts,remoteExploit,privEscalation)","LEAF",1
+14,"networkServiceInfo(net_gateway,smb_windows_admin_shares,anyProtocol,anyPort,root)","LEAF",1
+15,"vulExists(net_gateway,'MITRE-T1021.002',smb_windows_admin_shares,remoteExploit,privEscalation)","LEAF",1

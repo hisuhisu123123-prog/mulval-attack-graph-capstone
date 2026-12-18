@@ -1,0 +1,11 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(db_srv).
+attackGoal(accessFile(db_srv, read, 'stored_data')).
+
+/* [블록 2] 네트워크 접근 및 원격/내부 침투 (RULE 6/7 -> RULE 2 연계) */
+networkServiceInfo(db_srv, command_shell, anyProtocol, anyPort, user).
+vulExists(db_srv, 'VCDB-HACK-BRUTE_FORCE', command_shell).
+vulProperty('VCDB-HACK-BRUTE_FORCE', remoteExploit, privEscalation).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(db_srv, user, read, 'stored_data').

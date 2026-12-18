@@ -1,0 +1,11 @@
+1,"accessFile(end_user_or_employee,read,stored_data)","OR",0
+2,"RULE 10 (execCode implies file access)","AND",0
+3,"canAccessFile(end_user_or_employee,user,read,stored_data)","LEAF",1
+4,"execCode(end_user_or_employee,user)","OR",0
+5,"RULE 2 (remote exploit of a server program)","AND",0
+6,"netAccess(end_user_or_employee,anyProtocol,anyPort)","OR",0
+7,"RULE 6 (direct network access)","AND",0
+8,"hacl(internet,end_user_or_employee,anyProtocol,anyPort)","LEAF",1
+9,"attackerLocated(internet)","LEAF",1
+10,"networkServiceInfo(end_user_or_employee,unknown_svc,anyProtocol,anyPort,user)","LEAF",1
+11,"vulExists(end_user_or_employee,'VCDB-HACK-USE_OF_STOLEN_CREDS',unknown_svc,remoteExploit,privEscalation)","LEAF",1

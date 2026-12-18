@@ -1,0 +1,14 @@
+/* [블록 1] 공격자 시작 위치 및 최종 공격 목표 정의 */
+attackerLocated(internet).
+attackGoal(accessFile(finance, read, 'transmitted_unencrypted_data')).
+
+/* [블록 2 대체] 사회공학(피싱)/권한 오남용(Misuse) 실행 경로 */
+hasAccount(victim_user, finance, user).
+inCompetent(victim_user).
+vulExists(finance, 'VCDB-SOC-PHISHING', email_client).
+vulProperty('VCDB-SOC-PHISHING', remoteExploit, privEscalation).
+networkServiceInfo(finance, email_client, anyProtocol, anyPort, user).
+hacl(internet, finance, anyProtocol, anyPort).
+
+/* [블록 4] 데이터 침해 및 파일 접근 경로 */
+localFileProtection(finance, user, read, 'transmitted_unencrypted_data').
